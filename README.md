@@ -10,8 +10,6 @@
 
 ## 一、版本与数据下载（GitHub Releases）
 
-参照 [CBDB SQLite 数据发布方式](https://github.com/cbdb-project/cbdb_sqlite)，公开版完整数据包通过本仓库 **GitHub Releases** 分发（不直接放入 Git 提交历史，以保持仓库轻量）：
-
 - **当前版本**：`v2026.12.29`
 - **下载地址**：[Releases · v2026.12.29](https://github.com/TanyaBlanc/JinchengStone/releases/tag/v2026.12.29)
 - **Release 附件清单**：
