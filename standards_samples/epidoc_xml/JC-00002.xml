@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="zh">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>唐代经幢</title>
+        <respStmt>
+          <resp>Digital Epigraphy Standardization</resp>
+          <name>晋城碑刻数据库项目组</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>晋城碑刻数据库</authority>
+        <idno type="filename">JC-00002</idno>
+        <idno type="URI">https://jincheng-epigraphy.org/monument/JC-00002</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>晋城市城区北街街道马道巷</repository>
+            <idno type="localID">JC-00002</idno>
+          </msIdentifier>
+          <msContents>
+            <msItem class="http://www.eagle-network.eu/voc/typeins/lod/88">
+              <note type="inscriptionType">寺庙宗教</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <objectType ref="http://vocab.getty.edu/aat/300004829">经幢石塔</objectType>
+                  <material ref="http://vocab.getty.edu/aat/300011286">石灰岩</material>
+                  <dimensions type="body" unit="cm">
+                    <height type="高">70.0</height>
+                    <width>28.0</width>
+                    <depth>30.0</depth>
+                  </dimensions>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate notBefore="0676" notAfter="0676" evidence="精确年">唐仪凤元年</origDate>
+            </origin>
+            <provenance type="observed">
+              <p>马道巷 (WGS84: 35.506793, 112.837508; 精度: 建筑范围参考)</p>
+            </provenance>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface n="1" type="书影/拓片">
+      <graphic url="images/chengqu_p0036_f01.webp"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="edition">
+        <ab n="主体/未分面">
+          佛顶尊
+          <gap reason="lost" quantity="3" unit="character"/>
+          尼经幢佛顶尊
+          <gap reason="lost" quantity="2" unit="character"/>
+          罗……（本碑漶漫严重，仅能依稀辨认数字，故从略）
+        </ab>
+      </div>
+      <div type="bibliography">
+        <p n="主体/未分面">三晋石刻大全：晋城市城区卷 书6；晋城文物通览碑刻卷上：书页2；晋城文物通览近现代史迹及其他卷：书页2</p>
+      </div>
+      <div type="commentary">
+        <p source="三晋石刻大全">勒石于唐仪凤元年(676),现存于晋城市城区东大街社区马道巷。石灰岩质地，八面柱形经幢，高70、宽28、厚30厘米，上刻经文，楷体竖书。现仅能辨别出数字。</p>
+        <p source="晋城文物通览">勒石于唐仪凤元年(676),现存于晋城市城区东大街社区马道巷。石灰岩质地，八面柱形经幢，高70厘米，宽28厘米，厚30厘米，上刻经文，楷体竖书。现仅能辨别出数字。；东大街经幢位于城区北街街道办事处东大街社区观音阁南约20米处，村中公路东侧。为唐代经幢。青石质，已无顶座，幢身长0.78米，直径0.27米，呈八棱柱体，上部镌刻“佛顶尊胜陀罗尼经幢”字样，下部为经文，漫漶不清。</p>
+        <p type="audit:跨书重合合并">[2026-12-06] 并入重复条目 JC-07748（来源键：近现代史迹及其他卷:entry-00001）；依据：合并依据：【近现代史迹及其他卷】同在城区东大街社区、同为唐代八面《佛顶尊胜陀罗尼经幢》（高70×宽28×厚30 vs 长0.78×径0.27米），东大街别无第二座唐幢，确系同件；原行归档；原书地点异写：城区北街街道办事处东大街社区观音阁南约20米处</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1602 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "北齐造像石（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00001"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "造像及造像碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/text-feature/JC-00001-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 30.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00001"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/text-feature/JC-00001-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "北齐造像石（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/linguistic/JC-00001-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/event/writing/JC-00001-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/linguistic/JC-00001-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "北齐造像石",
+      "crm:P1_is_identified_by": "JC-00001",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "大齐乾明元年，岁在庚辰，二月癸未朔，八日庚寅，藏阴寺比丘昙始共道俗五十人等，敬造龙华像一躯。\n\n今得成就，上为皇帝陛下、师僧、父母、法界众生，同入萨婆若海。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/event/writing/JC-00001-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 北齐乾明元年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/text-feature/JC-00001-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "北齐乾明元年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0560-01-01",
+        "crm:P82b_end_of_the_end": "0560-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "北齐乾明元年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0560-01-01",
+        "crm:P82b_end_of_the_end": "0560-12-31"
+      },
+      "crm:P7_took_place_at": {
+        "@id": "jc:place/PLC-00002"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00002",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "泽州县金村镇寺南庄村青莲寺（古藏阴寺）",
+      "crm:P2_has_type": "原址",
+      "crm:P3_has_note": "晋城市泽州县金村镇 | 精度：原址双坐标",
+      "crm:P168_place_is_defined_by": "POINT(112.9893893 35.4581037)"
+    },
+    {
+      "@id": "jc:place/PLC-00001",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "晋城市博物馆",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市城区钟家庄街道 | 精度：建筑范围参考",
+      "crm:P168_place_is_defined_by": "POINT(112.862802 35.491513)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/audit/2749",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "P0原址行政区划纠偏",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/text-feature/JC-00001-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-29"
+      },
+      "crm:P3_has_note": "结论：修正PLC-00002为 泽州县/金村镇/寺南庄村（寺=青莲寺，点=青莲寺（古藏阴寺））。；依据：PLC-00002（原址）行政区划字段误抄自现存馆藏地，与自身site_name/reference_place及坐标不符。（置信度：high）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/audit/3042",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "qc_r11_flagship_ocr_fix",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/text-feature/JC-00001-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-29"
+      },
+      "crm:P3_has_note": "结论：JC-00001 录文“同人萨婆若海”订正为“同入萨婆若海” (col_sync=0)；依据：《泽州碑刻大全》作“同入萨婆若海”，《三晋石刻大全》误作“同人萨婆若海”（置信度：高）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "唐代经幢（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00002"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300004829",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "经幢石塔",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/40"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/text-feature/JC-00002-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 70.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 28.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 30.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00003"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002/text-feature/JC-00002-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "唐代经幢（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/linguistic/JC-00002-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/event/writing/JC-00002-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002/linguistic/JC-00002-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "唐代经幢",
+      "crm:P1_is_identified_by": "JC-00002",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "佛顶尊□□□尼经幢\n\n佛顶尊□□罗……\n\n（本碑漶漫严重，仅能依稀辨认数字，故从略）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002/event/writing/JC-00002-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 唐仪凤元年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/text-feature/JC-00002-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "唐仪凤元年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0676-01-01",
+        "crm:P82b_end_of_the_end": "0676-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "唐仪凤元年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0676-01-01",
+        "crm:P82b_end_of_the_end": "0676-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00003",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "马道巷",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市城区北街街道 | 精度：建筑范围参考",
+      "crm:P168_place_is_defined_by": "POINT(112.837508 35.506793)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002/audit/745",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "跨书重合合并",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/text-feature/JC-00002-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-06"
+      },
+      "crm:P3_has_note": "结论：并入重复条目 JC-07748（来源键：近现代史迹及其他卷:entry-00001）；依据：合并依据：【近现代史迹及其他卷】同在城区东大街社区、同为唐代八面《佛顶尊胜陀罗尼经幢》（高70×宽28×厚30 vs 长0.78×径0.27米），东大街别无第二座唐幢，确系同件；原行归档；原书地点异写：城区北街街道办事处东大街社区观音阁南约20米处（置信度：已核实）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00003",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "大周故崔君之墓志铭并序（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00003"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300266769",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "墓志葬具",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003/text-feature/JC-00003-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 44.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 42.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 12.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00004"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00003/text-feature/JC-00003-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "大周故崔君之墓志铭并序（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003/linguistic/JC-00003-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003/event/writing/JC-00003-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00003/linguistic/JC-00003-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "大周故崔君之墓志铭并序",
+      "crm:P1_is_identified_by": "JC-00003",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/92",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "墓葬哀祭"
+      },
+      "crm:P190_has_symbolic_content": "大周故崔君之墓志铭并序\n\n君讳志，博陵也。祖泰，梁任上党郡守，子孙故为泽州晋城县焉。原夫本系农皇，枝分尚父，公□代袭，衮冕相仍，史册具之，可略言矣。父讳悌，□任骠骑将军。\n\n公禀气中和，资灵秘妙，知色空□无实，悟生灭之难依，专务清虚，顿排名利。而□□有纪，景命斯终，大唐乾封二年，卒于私第，春秋六十有四。\n\n夫司徒氏，坤灵诞庆，匡德呈祥，抱贞顺之芳规，播柔明之雅则，有制版□长□郡君。岂谓与仁无验，积善徒言，大周圣历三年，卒于私寝，春秋九十。\n\n粤以长安三年岁次癸卯，一□癸巳朔，□二日甲寅，合塟于泽州城东南二里之高原，礼也。左临罗水，右带通衢，南枕平川，北依修陇。哀于□圮，以顾复恩重，攀慕情深，恐陵谷之将迁，托金石而铭德。\n\n其词曰：□邈哉崔氏，系自炎神。公□造起，黼藻相纷。祖维牧伯，父实将军。或忠或孝，□武兼文。惟公挺出，独悟玄真。重兹缶法，轻其假□。昭昭慈母，眷眷怀仁。贞明是蹈，婉顺斯珎。与善无验，瘗玉穷尘。铭今德于不朽，庶寝远而弥新。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00003/event/writing/JC-00003-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 武则天大周长安三年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003/text-feature/JC-00003-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "武则天大周长安三年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0703-01-01",
+        "crm:P82b_end_of_the_end": "0703-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00003/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "武则天大周长安三年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0703-01-01",
+        "crm:P82b_end_of_the_end": "0703-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00004",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "晋城市博物馆",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市城区钟家庄街道 | 精度：建筑范围参考",
+      "crm:P168_place_is_defined_by": "POINT(112.862802 35.491513)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "敕封牒文碑（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00020"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "地面立碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/text-feature/JC-00020-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 53.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 210.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 20.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00013"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020/text-feature/JC-00020-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "敕封牒文碑（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/linguistic/JC-00020-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/event/writing/JC-00020-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020/linguistic/JC-00020-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "敕封牒文碑",
+      "crm:P1_is_identified_by": "JC-00020",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/72",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "诏敕制诰"
+      },
+      "crm:P190_has_symbolic_content": "□奉勅：朕惟率世厉俗之制，为政所先；伏节死义之臣，为时罕见。昔□其士，今而进封，庶几恩荣，鼓舞幽显。惟尔生于五季，仕专一心，崛□扰攘之间，奋以精忠之节，视彦章而克□，配仁瞻而用光。有司遗文，久籍典祀，锡之侯爵，贲以嘉名。岂惟慰一郡之□，实以垂千古之□。尚其不昧，彰此□沐。宜特封忠烈侯。牒至，准勅。故牒。\n\n宣和四年三月日，太中大夫、守右臣李；太中大夫、守左臣王；少傅、太宰。\n\n宣和间进士□天□得□□□□□□其□天□专其子□义□□□□□人□□大□□也。□二十八年□□□，道士郭景昭应众人之请也。□□□□其已久湮，□后人不□□□□□□□□新□□□，或□□□□□□之□□也。\n\n应之曰：“使裴君□□□□□□□为之，□□□□□辉光，奈何□焉。□□□□条理典故，□引用宋事□□□。忠义，本朝之急务也。士大夫以伪命换官者，不可胜计，□知它日不因此□侯之增封者耶？”\n\n明昌五年秋七月十有二日，朝列大夫、泽州刺史许安仁书。\n\n冲素大德、前管内威仪道士郭景昭立石。\n\n宋德元刻。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020/event/writing/JC-00020-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 金明昌五年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/text-feature/JC-00020-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "金明昌五年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1194-01-01",
+        "crm:P82b_end_of_the_end": "1194-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "金明昌五年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1194-01-01",
+        "crm:P82b_end_of_the_end": "1194-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00013",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "晋城市第一中学校",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市城区北街街道 | 精度：校址参考",
+      "crm:P168_place_is_defined_by": "POINT(112.844124 35.509192)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020/audit/2661",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "著录文献格式统一",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/text-feature/JC-00020-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-28"
+      },
+      "crm:P3_has_note": "结论：批量修改著录文献中涉及《山西文华·史料编》影印本的《山右石刻丛编》《山右金石记》格式，统一补全“太原：三晋出版社，2018年，”并将括号改用分号衔接。；依据：updated_rows=208, updated_items=265（置信度：high）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "太和寨鸣凤班修路碑记（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00192"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "地面立碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/text-feature/JC-00192-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩（俗称青石）"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "通高",
+          "crm:P90_has_value": 244.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 86.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 14.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "轻中度残损/风化",
+        "crm:P3_has_note": "剥泐严重"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00001"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/text-feature/JC-00192-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "太和寨鸣凤班修路碑记（刻面：碑额；碑阳；碑阴）",
+      "crm:P2_has_type": "碑额；碑阳；碑阴",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/linguistic/JC-00192-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/event/writing/JC-00192-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/linguistic/JC-00192-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "太和寨鸣凤班修路碑记",
+      "crm:P1_is_identified_by": "JC-00192",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/107",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "公共营建与记事"
+      },
+      "crm:P190_has_symbolic_content": "（碑额）\n流芳百世\n\n（碑阳）\n\n太和寨鸣凤班修路碑记\n\n郡东四十里有珏山，崇□□□□□□□，两峰而驰，奔云耸凭，出入于灵踪；云旗飘渺，任□来于仙侣；笙鹤蹁跹，苍翠诡状，绮绾秀错。故志所载吐月之景者，殆天钟秀于是，而为泽州之胜□□□□□□也。\n\n山之下，丹溪环绕，砰湃潆洄；溪之西至穴□洼□，峦耸翠而青莲寺当其垠焉。每岁春，遐迩之贵游仕宦、农工商贾，以及老稚男女之朝山进香，通□□□□□绝者，□由乎此而过焉。所病者，上自青莲，下及丹水□间，石磴崎岖，为艰阻者，每多蹲踞之忧，不无颠蹶之患。\n\n岁在丁丑，郡之鸣凤班众等慨然有平理□□□□所用，募及四方乐输者，皆欣然愿出囊资，共成盛举。于口得金若干，遂命役因其故址而斥大之，相险隘之甚者，又改而开拓之，积其长约里许。视昔之忧蹲□□□者，无不履康庄而乐荡平矣。\n\n工既竣，嘱予作文以志。予□感而叹曰：异乎！凡人之情，莫不欲去危而就安，而囊之甘心履危者，岂姑息而不思耶？抑斯路之遭□□时耶？而今兹之接迹而来、联肩而往者，或一念珏山之神有所阴感，而斯路之遭甫得其时，而成者耶？然而鸣凤班之好善，与夫四方之乐输者，是又焉能若□□？爰勒诸贞珉，永垂不朽。俾后之视今，亦犹今之视昔，庶斯路之□不废也，非仅徒不没人善之意云。\n\n庚申恩贡生、候选教谕屏□李和中撰文；阳城县儒学生员法□陈焕新书丹。\n\n（施财姓名略）\n\n嘉庆二十三岁□丁丑葭月上浣谷旦立。玉工史建让、孟可富同镌。\n\n（碑阴）\n\n重修青莲寺玄帝殿碑记\n\n庙者，貌也；有其举之，莫敢废也。青莲为凤邑第一大观，南面珏山，双峰并峙，上有玄武金殿。年年上巳节前，善男信女四方云集，香烟之盛，拟武当焉。寺之西院玄武殿□，即珏山之后宫也。\n\n近因风风雨雨，颓圮日甚，人人恻然，彼此以目。有鸣凤班者，行戏四十余年矣，每岁仲春念六日，合班进香，信宿寺中，或供灯，或献帐，率以为常。班众议曰：“金像森严，殿宇就倾，此亟事也。吾辈不□以小善废大功。”于是集资□兼募化，立志重修。\n\n不五年而工程告竣。予喜其善念之诚，而殿宇涣然重新也，爰为之笔其事焉。是为序。\n\n吏部候选儒学复设教谕、乙酉科拔贡乔乐耕撰书。\n\n（施财姓名略）\n\n大清道光九年九月□□一日，鸣凤班合班公勒石。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/event/writing/JC-00192-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（碑额；碑阳；碑阴 / 清嘉庆二十二年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/text-feature/JC-00192-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清嘉庆二十二年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1817-01-01",
+        "crm:P82b_end_of_the_end": "1817-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清嘉庆二十二年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1817-01-01",
+        "crm:P82b_end_of_the_end": "1817-12-31"
+      },
+      "crm:P7_took_place_at": {
+        "@id": "jc:place/PLC-00139"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00139",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "泽州县金村镇寺南庄村青莲寺",
+      "crm:P2_has_type": "原址",
+      "crm:P3_has_note": "晋城市泽州县金村镇 | 精度：原址双坐标",
+      "crm:P168_place_is_defined_by": "POINT(112.9893893 35.4581037)"
+    },
+    {
+      "@id": "jc:place/PLC-00001",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "晋城市博物馆",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市城区钟家庄街道 | 精度：建筑范围参考",
+      "crm:P168_place_is_defined_by": "POINT(112.862802 35.491513)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/audit/182",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "跨书重合合并",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/text-feature/JC-00192-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-06"
+      },
+      "crm:P3_has_note": "结论：并入重复条目 JC-06949（来源键：上:entry-00962）；依据：合并依据：太和寨鸣凤班修路碑：题名、嘉庆二十二年、晋城博物馆及通高244厘米一致；宽86/84厘米异录；原书地点异写：晋城博物馆（置信度：已核实）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/audit/2750",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "P0原址行政区划纠偏",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/text-feature/JC-00192-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-29"
+      },
+      "crm:P3_has_note": "结论：修正PLC-00139为 泽州县/金村镇/寺南庄村（寺=青莲寺，点=-）。；依据：PLC-00139（原址）行政区划字段误抄自现存馆藏地，与自身site_name/reference_place及坐标不符。（置信度：high）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00403",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "西巷观音堂第三期工程功德碑（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00403"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "地面立碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403/text-feature/JC-00403-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩（俗称青石）"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "通高",
+          "crm:P90_has_value": 171.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 70.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 10.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00095"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00403/text-feature/JC-00403-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "西巷观音堂第三期工程功德碑（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403/linguistic/JC-00403-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403/event/writing/JC-00403-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00403/linguistic/JC-00403-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "西巷观音堂第三期工程功德碑",
+      "crm:P1_is_identified_by": "JC-00403",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "西巷观音堂第三期工程功德碑\n\n王小梅叁万元，李小兰伍佰元，刘荣堂伍佰元。\n\n杜改仙贰佰伍拾元，杜仙花贰佰伍拾元，来文香贰佰伍拾元，李荣花贰佰元。\n\n孔桂花壹佰伍拾元，苗陆军壹佰伍拾元。\n\n闫金全壹佰元，张金菊壹佰元，林保顺壹佰元，李峰壹佰元，李霞壹佰元，李波壹佰元，李肖壹佰元，赵浦娥壹佰元，李鹏祥壹佰元，李鹏飞壹佰元，赵断林壹佰元，王改改壹佰元，孔雪花壹佰元，解根旺壹佰元，牛真仙壹佰元，续翠英壹佰元，杜秋娥壹佰元，郭生荣壹佰元，郭发林壹佰元，吴胜利壹佰元，连小平壹佰元，王玉梅壹佰元，程录生壹佰元，小吴壹佰元，冯国庆壹佰元，赵双印壹佰元，杜鱼壹佰元，高乙启壹佰元，郭建平壹佰元，李云芳壹佰元，郎东元壹佰元，李小花壹佰元，王巧英壹佰元，原海棠壹佰元，卫小林壹佰元。\n\n徐小改伍拾元，宋昌伍拾元，孙燕伍拾元，耿续花伍拾元，申建国伍拾元，申海兵伍拾元，申建清伍拾元，刘桂兰伍拾元，李巧仙伍拾元，申瑞琴伍拾元。\n\n公元贰零零陆年丙戌玖月拾陆日立。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00403/event/writing/JC-00403-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 2006年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403/text-feature/JC-00403-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2006年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "2006-01-01",
+        "crm:P82b_end_of_the_end": "2006-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00403/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2006年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "2006-01-01",
+        "crm:P82b_end_of_the_end": "2006-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00095",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "城区南街街道西巷观音堂",
+      "crm:P2_has_type": "书载地点",
+      "crm:P3_has_note": "晋城市城区南街街道 | 精度：建筑参考点",
+      "crm:P168_place_is_defined_by": "POINT(112.834912 35.494882)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "青莲寺古德高僧记（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-01787"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "地面立碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": [
+        {
+          "@id": "https://jincheng-epigraphy.org/monument/JC-01787/text-feature/JC-01787-I1"
+        },
+        {
+          "@id": "https://jincheng-epigraphy.org/monument/JC-01787/text-feature/JC-01787-I2"
+        }
+      ],
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩（俗称青石）"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "通高",
+          "crm:P90_has_value": 123.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 65.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00357"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787/text-feature/JC-01787-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "青莲寺古德高僧记（刻面：碑阳）",
+      "crm:P2_has_type": "碑阳",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787/linguistic/JC-01787-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787/event/writing/JC-01787-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787/linguistic/JC-01787-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "青莲寺古德高僧记",
+      "crm:P1_is_identified_by": "JC-01787",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "青莲寺古德高僧记\n\n城隍信士共结法华邑，都有二十八人，各持念《法华经》一品，至一二年后，伦散出邑。今时衹有六七人，共结其志，供应硖石寺春冬二税若科；兼造上方阁一所，并画《法华》感应事相，及素画弥勒佛，即诸方使者，共同崇矣；兼述山寺奇景、古德高僧能事之迹，记也。\n\n郡城东南三十余里，丹流湾曲，山奄翠屏，云霞生双髻之峰，碧雾吐香炉之石。谷深景邃，地近山幽。藏阴南连礼浮，北接硖石之名，本非寺号；径通人行，时共称焉。\n\n初有昙始禅师，大齐起义之首，奏藏阴寺，讲《涅槃经》，感野雉来听，藏神遗绢，狝猴奉果，山神献飧。时之异人乎，其难识矣！\n\n周朝有惠远法师，即晋城霍秀人也。制《涅槃疏》，掷笔升空，精义入神，以验其旨，名振古今，号掷笔台，已现存焉。\n\n近唐代宗之运，神墨禅师，唐之贵叶，学究典坟，善闲庄老，舍荣慕道，晦迹亡名，藏阴宴坐，林薮行节，孤迅人难可俦。\n\n贞元之时，有智通法师，近朝供奉，聪惠天假其灵，善谈《涅槃》真文，制《六波罗密疏》，流于世也。\n\n今有惠愔禅师，业善儒门，博通子史，高道小事，弃笔从缁，究禅理而真心自开，习心观，定惠双运；居无定所，云林是家，远寻灵迹，来届此山。\n\n时有智岑，善讲天台教门，深远妙源，精义尤博，誓为佛使，行化人间。□□于此，知山灵秀，景胜处幽，名僧继踵。\n\n其时，愔公至此，欲过嵩岳，志求法华道场之处。土地时运，宿缘所追，乃感邦伯邀留。及有清信长老结邑请住。\n\n去太和二年，上方创造僧院，兼置普贤道场。为山寺荒废，岁久杜绝人来，道者难居，盖为差税。\n\n时太守王公，以善理人，慈爱育物，敬崇三宝，荷护伽蓝，自至山门，殷勤留请，兼舍禄粟，及劝官僚资助，并咸降差科。\n\n时有清信之士，以议助济差科。时有廿八人，□经□年间，人即沦散出邑，今有六七人，同为竭力，崇供山寺科□；并造阁一所，兼素画弥勒，兼诸方信施者，并邑外持念经人，具历此石；法华之应事，亦具载矣。\n\n邑人司徒映等，宿植深厚，菩提种成，法雨润根，善□开发，又能晦迹藏名，隐遁州城，肆和光混俗，乐道安穷，共结良缘，同修福利，心贞志固，刻石记文，咸集陈情，命余题述。\n\n龙兴寺上座大德道振撰\n\n邑人前试太常卿司徒映书\n\n唐大和七年十月廿二日记耳。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787/event/writing/JC-01787-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（碑阳 / 唐大和七年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787/text-feature/JC-01787-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "唐大和七年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0833-01-01",
+        "crm:P82b_end_of_the_end": "0833-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787/text-feature/JC-01787-I2",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "青莲寺上院赐额福岩之院牒（刻面：碑阴）",
+      "crm:P2_has_type": "碑阴",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787/linguistic/JC-01787-I2"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787/event/writing/JC-01787-I2"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787/linguistic/JC-01787-I2",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "青莲寺上院赐额福岩之院牒",
+      "crm:P1_is_identified_by": "JC-01800",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/72",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "诏敕制诰"
+      },
+      "crm:P190_has_symbolic_content": "青莲寺上院赐额“福严之院”牒\n\n青莲寺牒\n\n中书门下牒泽州：泽州奏，准勅，所管存留有无名额寺院，一、硖石山青莲上院，宜赐“福严之院”为额。牒奉勅：存留寺院等，宜令本州（除未胜任得额外），其余寺院各依前项名额书勒悬挂。牒至准勅，故牒。\n\n太平兴国三年五月二十五日牒。\n\n中书侍郎、平章事卢；右仆射兼门下侍郎、平章事；左仆射兼门下侍郎、平章事；泽州录事参军胡；推官王；大理寺丞、权知军州事韦；刺史齐。\n\n省朝、省琳、省坚、省饶、省圆；院主僧圆昭、圆密；典座僧德义；重晏、重晓、重训、重普、重杲、重兴、文峭、文峤、文□、文惠、文思、文修、文屿、文岫。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787/event/writing/JC-01787-I2",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（碑阴 / 北宋太平兴国三年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787/text-feature/JC-01787-I2"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "北宋太平兴国三年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0978-01-01",
+        "crm:P82b_end_of_the_end": "0978-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "唐大和七年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0833-01-01",
+        "crm:P82b_end_of_the_end": "0833-12-31"
+      },
+      "crm:P7_took_place_at": {
+        "@id": "jc:place/PLC-00945"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00945",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "泽州县青莲寺",
+      "crm:P2_has_type": "原址",
+      "crm:P3_has_note": "晋城市泽州县金村镇 | 精度：文献原址"
+    },
+    {
+      "@id": "jc:place/PLC-00357",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "青莲寺东北文昌、龙王殿南窗下",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市泽州县金村镇 | 精度：建筑范围参考",
+      "crm:P168_place_is_defined_by": "POINT(112.989445 35.458521)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787/audit/1",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "同石多面归并",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787/text-feature/JC-01787-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-11"
+      },
+      "crm:P3_has_note": "结论：共享物理载体 JC-01787，拆分为独立铭文记录并标注刻面：碑阴；依据：条目 JC-01800（青莲寺上院赐额福岩之院牒，北宋太平兴国三年）与 JC-01787 属同一通石碑之不同刻面（碑阴）（置信度：人工核实）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787/audit/1820",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "地图集著录补充",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787/text-feature/JC-01787-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-18"
+      },
+      "crm:P3_has_note": "结论：JC-01787-I1 福岩院赐额碑（碑阳·唐道振记）。原书描述实物，库载存佚未改；依据：同一碑两面，唐道振记与宋赐额牒分挂。通高与库录尺寸有异（置信度：同件，异录并存）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-01787/audit/1821",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "地图集著录补充",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-01787/text-feature/JC-01787-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-18"
+      },
+      "crm:P3_has_note": "结论：JC-01787-I2 福岩院赐额碑（碑阴·宋赐额牒）。原书描述实物，库载存佚未改；依据：同一碑两面，唐道振记与宋赐额牒分挂。通高与库录尺寸有异（置信度：同件，异录并存）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03626",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "复修神农庙碑记（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-03626"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "地面立碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626/text-feature/JC-03626-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626/event/production"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "碑身高",
+          "crm:P90_has_value": 170.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 74.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 14.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-01588"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03626/text-feature/JC-03626-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "复修神农庙碑记（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626/linguistic/JC-03626-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626/event/writing/JC-03626-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03626/linguistic/JC-03626-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "复修神农庙碑记",
+      "crm:P1_is_identified_by": "JC-03626",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "复修神农庙碑记\n\n羊头山麓古有神农庙，创建年代不详。明清之世，曾改庙为寺。年深日久，殿宇坍塌，仅留残垣断柱，不目睹。盖闻炎帝神农氏为华夏始祖，羊头山为炎帝播尝草之所，山巅存神农城、井遗址，环山祠庙遍布；山左炎帝陵寝，山右见清白二泉及五谷畦，文化遗存不胜举。\n\n时农历辛巳年春，在高平市委书记鄢科武、市长王新等市领导的关注下，神农镇党委书记梁晋高、镇长牛惠军率先发起弘扬炎帝文化、开发旅游产业、发展地方经济之宏愿，博采贤智，组建炎帝故里基金会；又得晋城市计划委员会鼎力支持，合镇支村两委、工矿企业、全体民众各输资财，共计三百余万元，聘临汾、忻州古建工程队，竟修一年告竣。\n\n农历壬午年仲夏，复修后之神农庙又巍然重现于羊头山麓。壮观之山门，由原隐山冈后石坡上三间残墙扩为五间，殿堂雄伟，座落于劈山砌石新建五百平方米阔台上，并增设台阶直通神农广场；炎帝大殿高悬于神农洗药池龙头之上。同时新建东西展厅十二间、后大殿三间，复建大殿东西耳楼十二间，重妆塑像，彩绘梁栋，殿宇宏伟，金碧辉煌。\n\n全镇党员干部群众于农闲之时，义务上山修砌石阶两千余米，将神农庙与山上炎帝活动遗址遗迹连为一体；同时筹资二百余万元，新修山下十二公里专线旅游公路。\n\n至此，顺利完成羊头山炎帝文化名胜区第一期工程。值工程告竣之时，刻碑勒石，以昭后世。\n\n高平市神农镇人民政府立\n\n公元二〇〇二年七月十日"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03626/event/writing/JC-03626-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 2002年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626/text-feature/JC-03626-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2002年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "2002-01-01",
+        "crm:P82b_end_of_the_end": "2002-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03626/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2002年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "2002-01-01",
+        "crm:P82b_end_of_the_end": "2002-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-01588",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "高平市神农镇羊头山神农庙",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市高平市神农镇 | 精度：建筑参考点",
+      "crm:P168_place_is_defined_by": "POINT(112.9597088 35.9254251)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "安贞堡“翠拥金瓯”匾（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-03922"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300010262",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "匾额楹联",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/257"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/text-feature/JC-03922-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 50.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 138.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "匾保存完整"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-01812"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922/text-feature/JC-03922-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "安贞堡“翠拥金瓯”匾（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/linguistic/JC-03922-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/event/writing/JC-03922-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922/linguistic/JC-03922-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "安贞堡“翠拥金瓯”匾",
+      "crm:P1_is_identified_by": "JC-03922",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/112",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "诗文题咏与书画"
+      },
+      "crm:P190_has_symbolic_content": "康熙甲寅五月吉旦\n\n翠拥金瓯\n\n进士，署高平县儒学教谕事，贾元旌题"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922/event/writing/JC-03922-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 清康熙十三年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/text-feature/JC-03922-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清康熙十三年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1674-01-01",
+        "crm:P82b_end_of_the_end": "1674-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清康熙十三年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1674-01-01",
+        "crm:P82b_end_of_the_end": "1674-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-01812",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "高平市原村乡良户村寨上村",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市高平市原村乡 | 精度：村级参考（观音堂／安贞堡具体遗址待核）",
+      "crm:P168_place_is_defined_by": "POINT(112.771632 35.75365)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922/audit/1774",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "地图集著录补充",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/text-feature/JC-03922-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-18"
+      },
+      "crm:P3_has_note": "结论：JC-03922-I1 翠拥金瓯题字。原书描述实物，库载存佚未改；依据：据题名、地点及纪年或正文特征比对（置信度：同件）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-06946",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "浮山摩崖（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-06946"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "摩崖石刻",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/190"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946/text-feature/JC-06946-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946/event/production"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-03363"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-06946/text-feature/JC-06946-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "浮山摩崖（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946/linguistic/JC-06946-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946/event/writing/JC-06946-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-06946/linguistic/JC-06946-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "浮山摩崖",
+      "crm:P1_is_identified_by": "JC-06946",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/112",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "诗文题咏与书画"
+      },
+      "crm:P190_has_symbolic_content": "（待补录全文）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-06946/event/writing/JC-06946-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 清嘉庆十五年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946/text-feature/JC-06946-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清嘉庆十五年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1810-01-01",
+        "crm:P82b_end_of_the_end": "1810-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-06946/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清嘉庆十五年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1810-01-01",
+        "crm:P82b_end_of_the_end": "1810-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-03363",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "泽州县金村镇浮山街村（浮山北壁邻近参考）",
+      "crm:P2_has_type": "书载地点",
+      "crm:P3_has_note": "晋城市泽州县金村镇 | 精度：邻近村级参考（浮山北壁待核）",
+      "crm:P168_place_is_defined_by": "POINT(112.974654 35.484747)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "赵才墓志铭（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00495"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300266769",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "墓志葬具",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/event/production"
+      },
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完整"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00354"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "赵才墓志铭（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/linguistic/JC-00495-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/event/writing/JC-00495-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/linguistic/JC-00495-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "赵才墓志铭",
+      "crm:P1_is_identified_by": "JC-00495",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/92",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "墓葬哀祭"
+      },
+      "crm:P190_has_symbolic_content": "君讳才，魏地，泽州晋城县人也。燕地赵郡，柬之胄，后胤之苗裔。衿缨养国，冠盖相参，股肱辅廷，回词谢赵，随任洛州洛阳县令。\n\n祖讳尚，文韬六艺，武跨三秦，忠□剖窍，□肝真乃冰清玉洁，孤能让尺，白□相连，学晓九流，诸子无不吞纳。□任洛州银事参军。\n\n高祖辅翊朝章，股肱凤阙，九收红恩，选得陕州司马。\n\n君乃黎孤情素，□矢炎炷，参连谢能，并□隐澣，存于□羽，文清颜敬，孟子□而爱学，□仲仕时，人号弘锦，字关文，承荫揣谢，群僚□笃一司。\n\n何其偪人，不遇遘疾，缠疴弘瘵，日深，窆于泉路，春秋七十有一。\n\n赵郡楚谢，上成颜容。往任诸侯，魏烽五长，颜如司马，□媲阿阳。乾坤隔绝，阴阳永分，君臣义别，天性辞亲。独守旷野，狐兔为邻，坟观马鬣，墓□龙山，四望平川，烟霞雾起。\n\n其词曰：\n\n大唐上元元年岁次甲戌十月廿一日甲申，合葬泽州晋城县西北四十里史村左一里，东跨石门之□，西望肫岭之峰，南届方山，北连青□之□。其东菀约可以精萃木石，风围甚足雕用。恐年逝迫，海变桑田，镌石为言，以为记耳。\n\n书此铭者，东海童子。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/event/writing/JC-00495-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 唐上元元年（唐高宗））",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "唐上元元年（唐高宗）",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0674-01-01",
+        "crm:P82b_end_of_the_end": "0674-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "唐上元元年（唐高宗）",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0674-01-01",
+        "crm:P82b_end_of_the_end": "0674-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00354",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "泽州县金村镇府城村玉皇庙",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市泽州县金村镇 | 精度：建筑参考点",
+      "crm:P168_place_is_defined_by": "POINT(112.937019 35.546294)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/audit/722",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "跨书重合合并",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-06"
+      },
+      "crm:P3_has_note": "结论：并入重复条目 JC-06789（来源键：上:entry-00398）；依据：合并依据：唐上元元年(760)府城玉皇庙《赵才墓志铭》/《石铭(赵才墓志铭)》，简介逐字吻合；原行归档；原书地点异写：泽州县府城玉皇庙（置信度：已核实）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/audit/2300",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "OCR脚注残符清理",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-28"
+      },
+      "crm:P3_has_note": "结论：据《泽州碑刻大全》原图确认行内数字/B为上标圆圈脚注号OCR误识（已跳过JC-01084/JC-02976）。；依据：剔除 2 处上标脚注残符：谢9，、白9。（置信度：高）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/audit/2863",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "P0干支历法勘误（纠正原书86年误差）",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-29"
+      },
+      "crm:P3_has_note": "结论：将JC-00495公元年由760正为674，dating_raw标为“唐上元元年（唐高宗）”并同步说明于简介。；依据：志文原文刻“大唐上元元年岁次甲戌十月廿一日甲申”，甲戌年且十月廿一日甲申严格对应唐高宗上元元年（674）；原三书均误按唐肃宗上元元年（760庚子）换算。（置信度：高）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-07622",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "大井头造像碑（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-07622"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "造像及造像碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622/text-feature/JC-07622-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 90.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 53.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 20.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "断裂已修复",
+        "crm:P3_has_note": "拼接后基本完整"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-03433"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-07622/text-feature/JC-07622-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "大井头造像碑（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622/linguistic/JC-07622-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622/event/writing/JC-07622-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-07622/linguistic/JC-07622-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "大井头造像碑",
+      "crm:P1_is_identified_by": "JC-07622",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "（待补录全文）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-07622/event/writing/JC-07622-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 隋代（风格断代；右下角“唐天历七年”为后人新刻伪款））",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622/text-feature/JC-07622-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "隋代（风格断代；右下角“唐天历七年”为后人新刻伪款）",
+        "crm:P3_has_note": "考证推断区间",
+        "crm:P82a_begin_of_the_begin": "0581-01-01",
+        "crm:P82b_end_of_the_end": "0618-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-07622/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "隋代（风格断代；右下角“唐天历七年”为后人新刻伪款）",
+        "crm:P3_has_note": "考证推断区间",
+        "crm:P82a_begin_of_the_begin": "0581-01-01",
+        "crm:P82b_end_of_the_end": "0618-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-03433",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "大井头村",
+      "crm:P2_has_type": "书载地点",
+      "crm:P3_has_note": "晋城市泽州县柳树口镇 | 精度：村级参考",
+      "crm:P168_place_is_defined_by": "POINT(113.16285 35.49087)"
+    }
+  ]
+}

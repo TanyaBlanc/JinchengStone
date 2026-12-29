@@ -1,0 +1,133 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00003",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "大周故崔君之墓志铭并序（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00003"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300266769",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "墓志葬具",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003/text-feature/JC-00003-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 44.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 42.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 12.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00004"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00003/text-feature/JC-00003-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "大周故崔君之墓志铭并序（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003/linguistic/JC-00003-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003/event/writing/JC-00003-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00003/linguistic/JC-00003-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "大周故崔君之墓志铭并序",
+      "crm:P1_is_identified_by": "JC-00003",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/92",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "墓葬哀祭"
+      },
+      "crm:P190_has_symbolic_content": "大周故崔君之墓志铭并序\n\n君讳志，博陵也。祖泰，梁任上党郡守，子孙故为泽州晋城县焉。原夫本系农皇，枝分尚父，公□代袭，衮冕相仍，史册具之，可略言矣。父讳悌，□任骠骑将军。\n\n公禀气中和，资灵秘妙，知色空□无实，悟生灭之难依，专务清虚，顿排名利。而□□有纪，景命斯终，大唐乾封二年，卒于私第，春秋六十有四。\n\n夫司徒氏，坤灵诞庆，匡德呈祥，抱贞顺之芳规，播柔明之雅则，有制版□长□郡君。岂谓与仁无验，积善徒言，大周圣历三年，卒于私寝，春秋九十。\n\n粤以长安三年岁次癸卯，一□癸巳朔，□二日甲寅，合塟于泽州城东南二里之高原，礼也。左临罗水，右带通衢，南枕平川，北依修陇。哀于□圮，以顾复恩重，攀慕情深，恐陵谷之将迁，托金石而铭德。\n\n其词曰：□邈哉崔氏，系自炎神。公□造起，黼藻相纷。祖维牧伯，父实将军。或忠或孝，□武兼文。惟公挺出，独悟玄真。重兹缶法，轻其假□。昭昭慈母，眷眷怀仁。贞明是蹈，婉顺斯珎。与善无验，瘗玉穷尘。铭今德于不朽，庶寝远而弥新。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00003/event/writing/JC-00003-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 武则天大周长安三年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003/text-feature/JC-00003-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "武则天大周长安三年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0703-01-01",
+        "crm:P82b_end_of_the_end": "0703-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00003/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00003"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "武则天大周长安三年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0703-01-01",
+        "crm:P82b_end_of_the_end": "0703-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00004",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "晋城市博物馆",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市城区钟家庄街道 | 精度：建筑范围参考",
+      "crm:P168_place_is_defined_by": "POINT(112.862802 35.491513)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="zh">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>浮山摩崖</title>
+        <respStmt>
+          <resp>Digital Epigraphy Standardization</resp>
+          <name>晋城碑刻数据库项目组</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>晋城碑刻数据库</authority>
+        <idno type="filename">JC-06946</idno>
+        <idno type="URI">https://jincheng-epigraphy.org/monument/JC-06946</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>晋城市泽州县金村镇泽州县金村镇浮山街村（浮山北壁邻近参考）</repository>
+            <idno type="localID">JC-06946</idno>
+          </msIdentifier>
+          <msContents>
+            <msItem class="http://www.eagle-network.eu/voc/typeins/lod/112">
+              <note type="inscriptionType">诗文题咏与书画</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <objectType ref="http://vocab.getty.edu/aat/300007023">摩崖石刻</objectType>
+                  <note type="subpartsDimensions">浮山主峰海拔1033米（题刻尺寸原书未载）</note>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate notBefore="1810" notAfter="1810" evidence="精确年">清嘉庆十五年</origDate>
+            </origin>
+            <provenance type="observed">
+              <p>泽州县金村镇浮山街村（浮山北壁邻近参考） (WGS84: 35.484747, 112.974654; 精度: 邻近村级参考（浮山北壁待核）)</p>
+            </provenance>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition">
+        <ab n="主体/未分面">
+          <note>（尚无全文录文，待后续补录）</note>
+        </ab>
+      </div>
+      <div type="bibliography">
+        <p n="主体/未分面">晋城文物通览碑刻卷上：书页377；晋城文物通览遗址墓葬石窟造像卷：书页309</p>
+      </div>
+      <div type="commentary">
+        <p source="晋城文物通览">勒石于清嘉庆十五年(1810)仲夏，现存泽州县金村镇浮山北壁。题刻楷体横书2字，款题竖书6字，共10字。；浮山摩崖题刻位于泽州县金村镇浮山山腰一巨石壁上。题刻内容为“女娲氏炼石处”。《大清一统志》、《泽州府志》、《凤台县志》等地理、方志典籍，一致记载了这里曾是“女娲补天处”。浮山有海上浮石、云浮山移之意，主峰高达1033米。浮山脚下的桐村，每年3月18日都有祭祀女娲的活动。</p>
+      </div>
+    </body>
+  </text>
+</TEI>

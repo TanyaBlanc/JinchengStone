@@ -1,0 +1,133 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-07622",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "大井头造像碑（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-07622"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "造像及造像碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622/text-feature/JC-07622-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 90.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 53.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 20.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "断裂已修复",
+        "crm:P3_has_note": "拼接后基本完整"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-03433"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-07622/text-feature/JC-07622-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "大井头造像碑（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622/linguistic/JC-07622-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622/event/writing/JC-07622-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-07622/linguistic/JC-07622-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "大井头造像碑",
+      "crm:P1_is_identified_by": "JC-07622",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "（待补录全文）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-07622/event/writing/JC-07622-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 隋代（风格断代；右下角“唐天历七年”为后人新刻伪款））",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622/text-feature/JC-07622-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "隋代（风格断代；右下角“唐天历七年”为后人新刻伪款）",
+        "crm:P3_has_note": "考证推断区间",
+        "crm:P82a_begin_of_the_begin": "0581-01-01",
+        "crm:P82b_end_of_the_end": "0618-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-07622/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-07622"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "隋代（风格断代；右下角“唐天历七年”为后人新刻伪款）",
+        "crm:P3_has_note": "考证推断区间",
+        "crm:P82a_begin_of_the_begin": "0581-01-01",
+        "crm:P82b_end_of_the_end": "0618-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-03433",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "大井头村",
+      "crm:P2_has_type": "书载地点",
+      "crm:P3_has_note": "晋城市泽州县柳树口镇 | 精度：村级参考",
+      "crm:P168_place_is_defined_by": "POINT(113.16285 35.49087)"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="zh">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>安贞堡“翠拥金瓯”匾</title>
+        <respStmt>
+          <resp>Digital Epigraphy Standardization</resp>
+          <name>晋城碑刻数据库项目组</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>晋城碑刻数据库</authority>
+        <idno type="filename">JC-03922</idno>
+        <idno type="URI">https://jincheng-epigraphy.org/monument/JC-03922</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>晋城市高平市原村乡高平市原村乡良户村寨上村</repository>
+            <idno type="localID">JC-03922</idno>
+          </msIdentifier>
+          <msContents>
+            <msItem class="http://www.eagle-network.eu/voc/typeins/lod/112">
+              <note type="inscriptionType">诗文题咏与书画</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <objectType ref="http://vocab.getty.edu/aat/300010262">匾额楹联</objectType>
+                  <material ref="http://vocab.getty.edu/aat/300011286">石灰岩</material>
+                  <dimensions type="body" unit="cm">
+                    <height type="高">50.0</height>
+                    <width>138.0</width>
+                  </dimensions>
+                </support>
+                <condition ana="http://www.eagle-network.eu/voc/statepreserv/lod/10">
+                  <p>完好（原录：匾保存完整；存佚：存在）</p>
+                </condition>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate notBefore="1674" notAfter="1674" evidence="精确年">清康熙十三年</origDate>
+            </origin>
+            <provenance type="observed">
+              <p>高平市原村乡良户村寨上村 (WGS84: 35.75365, 112.771632; 精度: 村级参考（观音堂／安贞堡具体遗址待核）)</p>
+            </provenance>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface n="1" type="书影/拓片">
+      <graphic url="images/gaoping_upper_p0295_f01.webp"/>
+    </surface>
+    <surface n="2" type="书影/拓片">
+      <graphic url="images/reviewed_gp_page_0248_rubbing-01.webp"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="edition">
+        <ab n="主体/未分面">康熙甲寅五月吉旦翠拥金瓯进士，署高平县儒学教谕事，贾元旌题</ab>
+      </div>
+      <div type="bibliography">
+        <p n="主体/未分面">三晋石刻大全：高平市卷上 书257；高平金石志：书116；晋城文物通览碑刻卷中：书页608；中国文物地图集·山西分册（中册） 第442页 287-C234 DTJ-JC0699</p>
+      </div>
+      <div type="commentary">
+        <p source="三晋石刻大全">镌刻于清康熙十三年(1674)五月。现存高平市原村乡上董峰村。该匾镶嵌于圆券门上方，宽138、高50厘米。楷体横书，贾元旌题。保存完好。</p>
+        <p source="高平金石志">在寨上村。清康熙十三年(1674)五月立石。匾为石灰岩，长138厘米，宽50厘米。贾无旌题。匾保存完整。安贞堡，今名寨上村：相传战国时秦将白起驻此并建城堡防卫。村北寨堡楼为清代遗物。城廓为长方形，东西宽96米，南北宽184米。城堡土墙高14.5米，现残存长约60米。城堡门开于村北，门洞高4米，宽3米，深7米。清康熙十三年所修。城门楼三楹，清道光十三年所建。</p>
+        <p source="晋城文物通览">镌刻于清康熙十三年(1674)五月。现存高平市原村乡上董峰村。该匾镶嵌于圆券门上方，宽138厘米，高50厘米。楷体横书，贾元旌题。保存完好。</p>
+        <p source="中国文物地图集·山西分册（中册）">第442页 287-C234 安贞寨门楼（原村乡寨上村中·清代）创建年代不详，清道光二十三年(1843)重建。坐北朝南，砖石混构，城寨平面长方形，北有城门楼，南为小城楼。城门楼面宽五间，进深9米，其上建有瞭望台，城门上书“翠拥金瓯”字样。</p>
+        <p type="audit:地图集著录补充">[2026-12-18] JC-03922-I1 翠拥金瓯题字。原书描述实物，库载存佚未改；依据：据题名、地点及纪年或正文特征比对</p>
+      </div>
+    </body>
+  </text>
+</TEI>

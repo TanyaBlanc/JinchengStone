@@ -1,0 +1,140 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "安贞堡“翠拥金瓯”匾（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-03922"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300010262",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "匾额楹联",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/257"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/text-feature/JC-03922-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 50.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 138.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "匾保存完整"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-01812"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922/text-feature/JC-03922-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "安贞堡“翠拥金瓯”匾（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/linguistic/JC-03922-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/event/writing/JC-03922-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922/linguistic/JC-03922-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "安贞堡“翠拥金瓯”匾",
+      "crm:P1_is_identified_by": "JC-03922",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/112",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "诗文题咏与书画"
+      },
+      "crm:P190_has_symbolic_content": "康熙甲寅五月吉旦\n\n翠拥金瓯\n\n进士，署高平县儒学教谕事，贾元旌题"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922/event/writing/JC-03922-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 清康熙十三年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/text-feature/JC-03922-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清康熙十三年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1674-01-01",
+        "crm:P82b_end_of_the_end": "1674-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清康熙十三年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1674-01-01",
+        "crm:P82b_end_of_the_end": "1674-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-01812",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "高平市原村乡良户村寨上村",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市高平市原村乡 | 精度：村级参考（观音堂／安贞堡具体遗址待核）",
+      "crm:P168_place_is_defined_by": "POINT(112.771632 35.75365)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03922/audit/1774",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "地图集著录补充",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03922/text-feature/JC-03922-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-18"
+      },
+      "crm:P3_has_note": "结论：JC-03922-I1 翠拥金瓯题字。原书描述实物，库载存佚未改；依据：据题名、地点及纪年或正文特征比对（置信度：同件）"
+    }
+  ]
+}

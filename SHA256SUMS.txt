@@ -1,0 +1,3 @@
+9d76b5c5a31c8ffdca9e2eda9679c79d69c187a884ca7c20c2213a0bb674f5cf  data.json
+ed6892289e61e6e57ddaba842634b1d3bd96d2dd25b2c6a7d3f10307b3096ddf  data_part1.json.gz
+e61757ad3af8a1c26b9baf302134415a9c184d3f11a3a268b1d5ac5129a3ab2b  jincheng-standards-samples-v2026.12.29.tar.gz

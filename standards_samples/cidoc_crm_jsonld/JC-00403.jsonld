@@ -1,0 +1,133 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00403",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "西巷观音堂第三期工程功德碑（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00403"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "地面立碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403/text-feature/JC-00403-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩（俗称青石）"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "通高",
+          "crm:P90_has_value": 171.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 70.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 10.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00095"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00403/text-feature/JC-00403-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "西巷观音堂第三期工程功德碑（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403/linguistic/JC-00403-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403/event/writing/JC-00403-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00403/linguistic/JC-00403-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "西巷观音堂第三期工程功德碑",
+      "crm:P1_is_identified_by": "JC-00403",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "西巷观音堂第三期工程功德碑\n\n王小梅叁万元，李小兰伍佰元，刘荣堂伍佰元。\n\n杜改仙贰佰伍拾元，杜仙花贰佰伍拾元，来文香贰佰伍拾元，李荣花贰佰元。\n\n孔桂花壹佰伍拾元，苗陆军壹佰伍拾元。\n\n闫金全壹佰元，张金菊壹佰元，林保顺壹佰元，李峰壹佰元，李霞壹佰元，李波壹佰元，李肖壹佰元，赵浦娥壹佰元，李鹏祥壹佰元，李鹏飞壹佰元，赵断林壹佰元，王改改壹佰元，孔雪花壹佰元，解根旺壹佰元，牛真仙壹佰元，续翠英壹佰元，杜秋娥壹佰元，郭生荣壹佰元，郭发林壹佰元，吴胜利壹佰元，连小平壹佰元，王玉梅壹佰元，程录生壹佰元，小吴壹佰元，冯国庆壹佰元，赵双印壹佰元，杜鱼壹佰元，高乙启壹佰元，郭建平壹佰元，李云芳壹佰元，郎东元壹佰元，李小花壹佰元，王巧英壹佰元，原海棠壹佰元，卫小林壹佰元。\n\n徐小改伍拾元，宋昌伍拾元，孙燕伍拾元，耿续花伍拾元，申建国伍拾元，申海兵伍拾元，申建清伍拾元，刘桂兰伍拾元，李巧仙伍拾元，申瑞琴伍拾元。\n\n公元贰零零陆年丙戌玖月拾陆日立。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00403/event/writing/JC-00403-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 2006年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403/text-feature/JC-00403-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2006年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "2006-01-01",
+        "crm:P82b_end_of_the_end": "2006-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00403/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00403"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2006年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "2006-01-01",
+        "crm:P82b_end_of_the_end": "2006-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00095",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "城区南街街道西巷观音堂",
+      "crm:P2_has_type": "书载地点",
+      "crm:P3_has_note": "晋城市城区南街街道 | 精度：建筑参考点",
+      "crm:P168_place_is_defined_by": "POINT(112.834912 35.494882)"
+    }
+  ]
+}

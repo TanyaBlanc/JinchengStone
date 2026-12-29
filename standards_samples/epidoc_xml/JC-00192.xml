@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="zh">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>太和寨鸣凤班修路碑记</title>
+        <respStmt>
+          <resp>Digital Epigraphy Standardization</resp>
+          <name>晋城碑刻数据库项目组</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>晋城碑刻数据库</authority>
+        <idno type="filename">JC-00192</idno>
+        <idno type="URI">https://jincheng-epigraphy.org/monument/JC-00192</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>晋城市城区钟家庄街道晋城市博物馆</repository>
+            <idno type="localID">JC-00192</idno>
+          </msIdentifier>
+          <msContents>
+            <msItem class="http://www.eagle-network.eu/voc/typeins/lod/107">
+              <note type="inscriptionType">公共营建与记事</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <objectType ref="http://vocab.getty.edu/aat/300007023">地面立碑</objectType>
+                  <material ref="http://vocab.getty.edu/aat/300011286">石灰岩（俗称青石）</material>
+                  <dimensions type="body" unit="cm">
+                    <height type="通高">244.0</height>
+                    <width>86.0</width>
+                    <depth>14.0</depth>
+                  </dimensions>
+                </support>
+                <condition ana="http://www.eagle-network.eu/voc/statepreserv/lod/11">
+                  <p>轻中度残损/风化（原录：剥泐严重；存佚：存在）</p>
+                </condition>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origPlace>
+                泽州县金村镇寺南庄村青莲寺
+                <geo>35.4581037 112.9893893</geo>
+              </origPlace>
+              <origDate notBefore="1817" notAfter="1817" evidence="精确年">清嘉庆二十二年</origDate>
+            </origin>
+            <provenance type="observed">
+              <p>晋城市博物馆 (WGS84: 35.491513, 112.862802; 精度: 建筑范围参考)</p>
+            </provenance>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface n="1" type="书影/拓片">
+      <graphic url="images/chengqu_p0291_f01.webp"/>
+    </surface>
+    <surface n="2" type="书影/拓片">
+      <graphic url="images/chengqu_p0292_f01.webp"/>
+    </surface>
+    <surface n="3" type="书影/拓片">
+      <graphic url="images/reviewed_v2_page_0237_1.webp"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="edition">
+        <ab n="碑额；碑阳；碑阴">
+          （碑额）流芳百世（碑阳）太和寨鸣凤班修路碑记郡东四十里有珏山，崇
+          <gap reason="lost" quantity="7" unit="character"/>
+          ，两峰而驰，奔云耸凭，出入于灵踪；云旗飘渺，任
+          <gap reason="lost" quantity="1" unit="character"/>
+          来于仙侣；笙鹤蹁跹，苍翠诡状，绮绾秀错。故志所载吐月之景者，殆天钟秀于是，而为泽州之胜
+          <gap reason="lost" quantity="6" unit="character"/>
+          也。山之下，丹溪环绕，砰湃潆洄；溪之西至穴
+          <gap reason="lost" quantity="1" unit="character"/>
+          洼
+          <gap reason="lost" quantity="1" unit="character"/>
+          ，峦耸翠而青莲寺当其垠焉。每岁春，遐迩之贵游仕宦、农工商贾，以及老稚男女之朝山进香，通
+          <gap reason="lost" quantity="5" unit="character"/>
+          绝者，
+          <gap reason="lost" quantity="1" unit="character"/>
+          由乎此而过焉。所病者，上自青莲，下及丹水
+          <gap reason="lost" quantity="1" unit="character"/>
+          间，石磴崎岖，为艰阻者，每多蹲踞之忧，不无颠蹶之患。岁在丁丑，郡之鸣凤班众等慨然有平理
+          <gap reason="lost" quantity="4" unit="character"/>
+          所用，募及四方乐输者，皆欣然愿出囊资，共成盛举。于口得金若干，遂命役因其故址而斥大之，相险隘之甚者，又改而开拓之，积其长约里许。视昔之忧蹲
+          <gap reason="lost" quantity="3" unit="character"/>
+          者，无不履康庄而乐荡平矣。工既竣，嘱予作文以志。予
+          <gap reason="lost" quantity="1" unit="character"/>
+          感而叹曰：异乎！凡人之情，莫不欲去危而就安，而囊之甘心履危者，岂姑息而不思耶？抑斯路之遭
+          <gap reason="lost" quantity="2" unit="character"/>
+          时耶？而今兹之接迹而来、联肩而往者，或一念珏山之神有所阴感，而斯路之遭甫得其时，而成者耶？然而鸣凤班之好善，与夫四方之乐输者，是又焉能若
+          <gap reason="lost" quantity="2" unit="character"/>
+          ？爰勒诸贞珉，永垂不朽。俾后之视今，亦犹今之视昔，庶斯路之
+          <gap reason="lost" quantity="1" unit="character"/>
+          不废也，非仅徒不没人善之意云。庚申恩贡生、候选教谕屏
+          <gap reason="lost" quantity="1" unit="character"/>
+          李和中撰文；阳城县儒学生员法
+          <gap reason="lost" quantity="1" unit="character"/>
+          陈焕新书丹。（施财姓名略）嘉庆二十三岁
+          <gap reason="lost" quantity="1" unit="character"/>
+          丁丑葭月上浣谷旦立。玉工史建让、孟可富同镌。（碑阴）重修青莲寺玄帝殿碑记庙者，貌也；有其举之，莫敢废也。青莲为凤邑第一大观，南面珏山，双峰并峙，上有玄武金殿。年年上巳节前，善男信女四方云集，香烟之盛，拟武当焉。寺之西院玄武殿
+          <gap reason="lost" quantity="1" unit="character"/>
+          ，即珏山之后宫也。近因风风雨雨，颓圮日甚，人人恻然，彼此以目。有鸣凤班者，行戏四十余年矣，每岁仲春念六日，合班进香，信宿寺中，或供灯，或献帐，率以为常。班众议曰：“金像森严，殿宇就倾，此亟事也。吾辈不
+          <gap reason="lost" quantity="1" unit="character"/>
+          以小善废大功。”于是集资
+          <gap reason="lost" quantity="1" unit="character"/>
+          兼募化，立志重修。不五年而工程告竣。予喜其善念之诚，而殿宇涣然重新也，爰为之笔其事焉。是为序。吏部候选儒学复设教谕、乙酉科拔贡乔乐耕撰书。（施财姓名略）大清道光九年九月
+          <gap reason="lost" quantity="2" unit="character"/>
+          一日，鸣凤班合班公勒石。
+        </ab>
+      </div>
+      <div type="bibliography">
+        <p n="碑额；碑阳；碑阴">三晋石刻大全：晋城市城区卷 书261–262；泽州县卷下 书574；泽州县卷下 书618；泽州碑刻大全：第2册 书198–199；第2册 书206–207；晋城佛教金石录：上册 书157–158；上册 书161；晋城文物通览碑刻卷上：书页383；三晋石刻总目：晋城市卷 书页60；晋城金石志：上编书页295–296、下编书页796；晋城金石志：上编书页300、下编书页807–808</p>
+      </div>
+      <div type="commentary">
+        <p source="三晋石刻大全">勒石于清嘉庆二十三年(1818)十月。现存于晋城博物馆。圆首青石碑，身首一体，通高244、宽86、厚14厘米。碑首刻花卉图案，正中书“流芳百世”4字。碑记太和寨鸣凤班集资维修珏山朝山道路之事。全文楷体竖书，共558字，计9列，每列60余字。李和中撰文，陈焕新书丹。碑面剥泐严重，且已断为三截。碑阴为道光九年鸣凤班“重修青莲寺玄帝殿碑记”，一并录文于后。</p>
+        <p source="三晋石刻大全">清嘉庆二十二年(1817)十一月勒石。现存青莲寺。已断作三截。碑文记叙鸣凤班为青莲寺修路里许事。鸣凤班为上党梆子著名班社，东家为凤台县东四义村(今属泽州县巴公镇)太和寨史家。成立于乾隆五十年代初。碑上有当时东家史宗经(官户部河南、江南司员外郎)捐银十两之记载。李和中撰，陈焕新书。李和中，凤台人，嘉庆五年恩贡，候选教谕。陈焕新，凤台人，秀才。《晋城金石志》全文收录。</p>
+        <p source="三晋石刻大全">清道光九年(1829)勒石。现存青莲寺。刻于嘉庆二十二年《太和寨鸣凤班修路碑记》碑阴。碑文记叙鸣凤班捐资修玄帝殿事。乔乐耕撰书。乔乐耕，凤台人，道光五年拔贡。《晋城金石志》全文著录。现存完好。</p>
+        <p source="泽州碑刻大全">原在青莲寺，已断作三截，现存晋城市博物馆。勒石于清嘉庆二十二年(1817)。李和中撰文，陈焕新书丹。碑叙鸣凤班为青莲寺修路里许事。鸣凤班为上党梆子著名班社，东家为凤台县东四义村(今属泽州县巴公镇)太和寨史家。成立于乾隆五十年作初。碑上有当时东家史宗经(官户部河南、江南司员外郎)捐银十两之记载。李和中，凤台人，嘉庆五年恩贡，候选教谕。陈焕新，凤台人，秀才。碑存。</p>
+        <p source="泽州碑刻大全">原在青莲寺，现存晋城市博物馆。刻于《太和寨鸣凤班修路碑记》碑阴。勒石于清道光九年(1829)。乔乐耕撰文并书丹。碑叙鸣凤班捐资修玄帝殿事，内有“有鸣凤班者，行戏四十余年矣”记载。乔乐耕，凤台人，道光五年拔贡。</p>
+        <p source="晋城佛教金石录">在青莲寺，已断作三截。清嘉庆二十二年（一八一七）立。李和中撰，陈焕新书。碑叙鸣凤班为青莲寺修路事。鸣凤班为上党梆子著名班社，东家为凤台县东四义村（今属泽州县巴公镇）太和寨史家。成立于乾隆五十年代初。碑上有当时东家史宗经（官户部河南江南司员外郎）捐银十两之记载。李和中，凤台人，嘉庆五年恩贡，候选教谕。陈焕新，凤台人，秀才。存。《晋城金石志》收录碑文。</p>
+        <p source="晋城佛教金石录">在青莲寺。清道光九年一八二九）立・系刻于嘉庆二十二年〈太和寨鸣凤班修路碑记〉背后。乔乐耕撰书。碑叙鸣凤班捐资修玄帝殿事，内有一有鸣凤班者，行戏四十余年矣记载。乔乐耕，凤台人，道光五年拔贡。今存。《晋城金石志》《三晋石刻大全·泽州县卷》皆收录。</p>
+        <p source="晋城文物通览">勒石于清嘉庆二十二年(1817),可能原在珏山，因某种原因坠于山谷路边,被文物部门救之,现存晋城博物馆。身首一体,通高244厘米，宽84厘米。碑首正中竖镌楷体“流芳百世”4字,左右分镌云龙戏珠图案。碑身边饰为万字纹。碑文在写珏山钟灵毓秀、进香者不绝的基础上,记述了鸣凤戏班募资修筑珏山路的起因、经过和结果,并指出勒碑之意(不仅是“不没人善”)。碑文楷体,共445字,计7行行65字,候选教谕李和中撰,儒学生员陈焕新书。凡官员之捐镌以特大字。碑破掉一块，并有一裂纹。</p>
+        <p source="三晋石刻总目">在泽州县金村镇青莲寺，已断作三截。嘉庆二十二年（1817）立。李和中撰，陈焕新书。碑叙鸣凤班为青莲寺修路里许事。鸣凤班为上党梆子著名班社，东家为凤台县东四义村（今属泽州县巴公镇）太和寨史家。成立于乾隆五十年代初。碑上有当时东家史宗经（官户部河南、江南司员外郎）捐银十两之记载。李和中，凤台人，嘉庆五年恩贡，候选教谕。陈焕新，凤台人，秀才。存。</p>
+        <p source="晋城金石志">在晋城郊区铺头乡青莲寺，已断作三截。嘉庆二十二年(1817) 立。李和中撰，陈焕新书。碑叙鸣凤班为青莲寺修路里许事。鸣凤班为上党梆子著名班社，东家为凤台县东四义村（今属郊区巴公镇）太和寨史家。成立于乾隆五十年代初。碑上有当时东家史宗经（官户部河南、江南司员外郎）捐银十两之记载。李和中，凤台人，嘉庆五年恩贡，候选教谕。陈焕新，凤台人，秀才。存。</p>
+        <p source="晋城金石志">在晋城郊区铺头乡青莲寺。道光九年（1829）立。系刻于嘉庆二十二年《太和寨鸣凤班修路碑记》背后。乔乐耕撰书。碑叙鸣凤班捐资修玄帝殿事，内有“有鸣凤班者，行戏四十余年矣”记载。乔乐耕，凤台人，道光五年拔贡。今存。</p>
+        <p type="audit:跨书重合合并">[2026-12-06] 并入重复条目 JC-06949（来源键：上:entry-00962）；依据：合并依据：太和寨鸣凤班修路碑：题名、嘉庆二十二年、晋城博物馆及通高244厘米一致；宽86/84厘米异录；原书地点异写：晋城博物馆</p>
+        <p type="audit:P0原址行政区划纠偏">[2026-12-29] 修正PLC-00139为 泽州县/金村镇/寺南庄村（寺=青莲寺，点=-）。；依据：PLC-00139（原址）行政区划字段误抄自现存馆藏地，与自身site_name/reference_place及坐标不符。</p>
+      </div>
+    </body>
+  </text>
+</TEI>

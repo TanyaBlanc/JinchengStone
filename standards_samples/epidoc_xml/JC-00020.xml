@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="zh">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>敕封牒文碑</title>
+        <respStmt>
+          <resp>Digital Epigraphy Standardization</resp>
+          <name>晋城碑刻数据库项目组</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>晋城碑刻数据库</authority>
+        <idno type="filename">JC-00020</idno>
+        <idno type="URI">https://jincheng-epigraphy.org/monument/JC-00020</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>晋城市城区北街街道东大街上东关第一中学校崇实苑</repository>
+            <idno type="localID">JC-00020</idno>
+          </msIdentifier>
+          <msContents>
+            <msItem class="http://www.eagle-network.eu/voc/typeins/lod/72">
+              <note type="inscriptionType">诏敕制诰</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <objectType ref="http://vocab.getty.edu/aat/300007023">地面立碑</objectType>
+                  <material ref="http://vocab.getty.edu/aat/300011286">石灰岩</material>
+                  <dimensions type="body" unit="cm">
+                    <height type="高">53.0</height>
+                    <width>210.0</width>
+                    <depth>20.0</depth>
+                  </dimensions>
+                  <note type="subpartsDimensions">座高97厘米；碑座宽131厘米；碑座厚40厘米</note>
+                </support>
+                <condition ana="http://www.eagle-network.eu/voc/statepreserv/lod/10">
+                  <p>完好（原录：保存完好；存佚：存在）</p>
+                </condition>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate notBefore="1194" notAfter="1194" evidence="精确年">金明昌五年</origDate>
+            </origin>
+            <provenance type="observed">
+              <p>晋城市第一中学校 (WGS84: 35.509192, 112.844124; 精度: 校址参考)</p>
+            </provenance>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface n="1" type="书影/拓片">
+      <graphic url="images/chengqu_p0055_f01.webp"/>
+    </surface>
+    <surface n="2" type="书影/拓片">
+      <graphic url="images/chengqu_p0055_f02.webp"/>
+    </surface>
+    <surface n="3" type="书影/拓片">
+      <graphic url="images/reviewed_v4_page_0215_1.webp"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="edition">
+        <ab n="主体/未分面">
+          <gap reason="lost" quantity="1" unit="character"/>
+          奉勅：朕惟率世厉俗之制，为政所先；伏节死义之臣，为时罕见。昔
+          <gap reason="lost" quantity="1" unit="character"/>
+          其士，今而进封，庶几恩荣，鼓舞幽显。惟尔生于五季，仕专一心，崛
+          <gap reason="lost" quantity="1" unit="character"/>
+          扰攘之间，奋以精忠之节，视彦章而克
+          <gap reason="lost" quantity="1" unit="character"/>
+          ，配仁瞻而用光。有司遗文，久籍典祀，锡之侯爵，贲以嘉名。岂惟慰一郡之
+          <gap reason="lost" quantity="1" unit="character"/>
+          ，实以垂千古之
+          <gap reason="lost" quantity="1" unit="character"/>
+          。尚其不昧，彰此
+          <gap reason="lost" quantity="1" unit="character"/>
+          沐。宜特封忠烈侯。牒至，准勅。故牒。宣和四年三月日，太中大夫、守右臣李；太中大夫、守左臣王；少傅、太宰。宣和间进士
+          <gap reason="lost" quantity="1" unit="character"/>
+          天
+          <gap reason="lost" quantity="1" unit="character"/>
+          得
+          <gap reason="lost" quantity="6" unit="character"/>
+          其
+          <gap reason="lost" quantity="1" unit="character"/>
+          天
+          <gap reason="lost" quantity="1" unit="character"/>
+          专其子
+          <gap reason="lost" quantity="1" unit="character"/>
+          义
+          <gap reason="lost" quantity="5" unit="character"/>
+          人
+          <gap reason="lost" quantity="2" unit="character"/>
+          大
+          <gap reason="lost" quantity="2" unit="character"/>
+          也。
+          <gap reason="lost" quantity="1" unit="character"/>
+          二十八年
+          <gap reason="lost" quantity="3" unit="character"/>
+          ，道士郭景昭应众人之请也。
+          <gap reason="lost" quantity="4" unit="character"/>
+          其已久湮，
+          <gap reason="lost" quantity="1" unit="character"/>
+          后人不
+          <gap reason="lost" quantity="8" unit="character"/>
+          新
+          <gap reason="lost" quantity="3" unit="character"/>
+          ，或
+          <gap reason="lost" quantity="6" unit="character"/>
+          之
+          <gap reason="lost" quantity="2" unit="character"/>
+          也。应之曰：“使裴君
+          <gap reason="lost" quantity="7" unit="character"/>
+          为之，
+          <gap reason="lost" quantity="5" unit="character"/>
+          辉光，奈何
+          <gap reason="lost" quantity="1" unit="character"/>
+          焉。
+          <gap reason="lost" quantity="4" unit="character"/>
+          条理典故，
+          <gap reason="lost" quantity="1" unit="character"/>
+          引用宋事
+          <gap reason="lost" quantity="3" unit="character"/>
+          。忠义，本朝之急务也。士大夫以伪命换官者，不可胜计，
+          <gap reason="lost" quantity="1" unit="character"/>
+          知它日不因此
+          <gap reason="lost" quantity="1" unit="character"/>
+          侯之增封者耶？”明昌五年秋七月十有二日，朝列大夫、泽州刺史许安仁书。冲素大德、前管内威仪道士郭景昭立石。宋德元刻。
+        </ab>
+      </div>
+      <div type="bibliography">
+        <p n="主体/未分面">三晋石刻大全：晋城市城区卷 书25；泽州碑刻大全：第4册 书172–173；晋城文物通览碑刻卷上：书页8；山右石刻丛编：卷二十二页十五；山右金石记：卷九十五金石记七页二十一；晋城金石志：上编书页75、下编书页387–388</p>
+      </div>
+      <div type="commentary">
+        <p source="三晋石刻大全">勒石于金明昌五年(1194)七月，现存于晋城市城区东大街上东关第一中学校崇实苑。石灰岩横碑，安放在新配置的青石基座上，高53、宽210、厚20厘米，座高97、宽131、厚40厘米。碑文共两部分，前为宋宣和四年(1122)敕封忠烈侯之文，后为金明昌五年勒石时的相关说明。草体竖书，敕文约160字，计21行，行8字；说明及落款计12行，行17字。保存完好。</p>
+        <p source="泽州碑刻大全">原在泽州府治东关旌忠庙。勒石于金明昌五年(1194)。《晋城金石志》载：“碑文前刊宣和四年(1122)敕赐旌忠庙裴约特封忠列侯牒文，为当时吏部尚书王孝迪札奏。后有明昌五年泽州刺史许安仁跋，历叙黄牒辗转传递及刻石情节。按：裴约，后唐昭义军节度使李嗣昭牙将，守泽州。嗣昭卒，其子继韬降梁。约不从，坚守泽州。庄宗李存勖闻，顾符存审曰：吾不惜泽州与梁，一州易得，约难得也。尔识机便为我取约来。'存审以五千骑驰至州，而梁兵已破泽州，约见杀。王孝迪，琅琊人，曾知泽州军事。许安仁，交河人，泽州刺史，《金史》有传。文中有盗发东南'句，指宣和二年浙江方腊起义事。《山西通志·金石记》、《山右石刻丛编》并著录。《泽州府志》、《凤台县志》收入艺文。今存晋城市一中阅览室西。”</p>
+        <p source="晋城文物通览">勒石于金明昌五年(1194)七月，现存于晋城市城区东大街上东关第一中学校崇实苑。石灰岩横碑，安放在新配置的青石基座上，高53厘米，宽210厘米，厚20厘米，座高97厘米，宽131厘米，厚40厘米。碑文共两部分，前敕文，宋宣和四年敕封忠烈侯之文，后为金明昌五年勒石时的相关说明。草体竖书，敕文168字，计21行，行8字。说明及落款计12行，行17字。保存完好。</p>
+        <p source="山右金石记">宋敕赐旌忠庙牒明昌五年，今在泽州府城。凤台县志：旌忠庙牒宋宣和四年敕赐，金明昌五年许安仁摹勒于石。牒云：礼部状，承敕，吏部尚书王孝迪札子奏云请进止。牒奉敕，特封忠烈侯。牒至，唯敕故牒。宣和四年五月牒。大中大夫、守右丞李、大中大夫、守左丞王、少傅、太宰考牒中右丞李者李邦彦，左丞王者王安中，少傅、太宰，而不书姓者，王黼也。其时奸臣擅权，蔡京之后，继以王黼，误国乱政，元气剥削已尽，而牒文已非国初体制，可以观世变矣。宋祭裴忠烈文石刻同前。凤台县志：石刻在旌忠庙，宋知军州陈仲儒撰文，剀切激肚。后有许安仁诗云：郭师求书陈君祭文于石，因取近所作过旌忠庙诗并书以遗邦人，岁时歌以祀，庶克见烈大夫之髣髴也。明昌五年九月三十日书。内称郭师，则道士郭景绍也。</p>
+        <p source="晋城金石志">原在泽州府治东关旌忠庙（今晋城一中校址）。明昌五年（1149）立石。碑文前刊宣和四年（1122）敕赐旌忠庙裴约特封忠列侯牒文，为当时吏部尚书王孝迪札奏。后有明昌五年泽州刺史许安仁跋，历叙黄牒辗转传递及刻石情节。按：裴约，后唐昭义军节度使李嗣昭牙将，守泽州。嗣昭卒，其子继韬降梁。约不从，坚守泽州。庄宗李存勖闻，顾符彦审曰：“吾不惜泽州与梁，一州易得，约难得也。尔识机便为我取约来。”李存审以五千骑驰至州，而梁兵已破泽州，约见杀。王孝迪，琅琊人，曾知泽州军事。许安仁，交河人，泽州刺史，《金史》有传。文中有“盗发东南”句，指宣和二年浙江方腊起义事。《山西通志·金石记》、《山右石刻丛编》并著录。《泽州府志》、《凤台县志》收入艺文。今存晋城市一中阅览室西。</p>
+        <p type="audit:著录文献格式统一">[2026-12-28] 批量修改著录文献中涉及《山西文华·史料编》影印本的《山右石刻丛编》《山右金石记》格式，统一补全“太原：三晋出版社，2018年，”并将括号改用分号衔接。；依据：updated_rows=208, updated_items=265</p>
+      </div>
+    </body>
+  </text>
+</TEI>

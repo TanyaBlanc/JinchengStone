@@ -1,0 +1,158 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "北齐造像石（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00001"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "造像及造像碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/text-feature/JC-00001-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 30.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00001"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/text-feature/JC-00001-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "北齐造像石（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/linguistic/JC-00001-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/event/writing/JC-00001-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/linguistic/JC-00001-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "北齐造像石",
+      "crm:P1_is_identified_by": "JC-00001",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "大齐乾明元年，岁在庚辰，二月癸未朔，八日庚寅，藏阴寺比丘昙始共道俗五十人等，敬造龙华像一躯。\n\n今得成就，上为皇帝陛下、师僧、父母、法界众生，同入萨婆若海。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/event/writing/JC-00001-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 北齐乾明元年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/text-feature/JC-00001-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "北齐乾明元年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0560-01-01",
+        "crm:P82b_end_of_the_end": "0560-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "北齐乾明元年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0560-01-01",
+        "crm:P82b_end_of_the_end": "0560-12-31"
+      },
+      "crm:P7_took_place_at": {
+        "@id": "jc:place/PLC-00002"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00002",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "泽州县金村镇寺南庄村青莲寺（古藏阴寺）",
+      "crm:P2_has_type": "原址",
+      "crm:P3_has_note": "晋城市泽州县金村镇 | 精度：原址双坐标",
+      "crm:P168_place_is_defined_by": "POINT(112.9893893 35.4581037)"
+    },
+    {
+      "@id": "jc:place/PLC-00001",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "晋城市博物馆",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市城区钟家庄街道 | 精度：建筑范围参考",
+      "crm:P168_place_is_defined_by": "POINT(112.862802 35.491513)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/audit/2749",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "P0原址行政区划纠偏",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/text-feature/JC-00001-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-29"
+      },
+      "crm:P3_has_note": "结论：修正PLC-00002为 泽州县/金村镇/寺南庄村（寺=青莲寺，点=青莲寺（古藏阴寺））。；依据：PLC-00002（原址）行政区划字段误抄自现存馆藏地，与自身site_name/reference_place及坐标不符。（置信度：high）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00001/audit/3042",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "qc_r11_flagship_ocr_fix",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00001/text-feature/JC-00001-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-29"
+      },
+      "crm:P3_has_note": "结论：JC-00001 录文“同人萨婆若海”订正为“同入萨婆若海” (col_sync=0)；依据：《泽州碑刻大全》作“同入萨婆若海”，《三晋石刻大全》误作“同人萨婆若海”（置信度：高）"
+    }
+  ]
+}
