@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="zh">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>复修神农庙碑记</title>
+        <respStmt>
+          <resp>Digital Epigraphy Standardization</resp>
+          <name>晋城碑刻数据库项目组</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>晋城碑刻数据库</authority>
+        <idno type="filename">JC-03626</idno>
+        <idno type="URI">https://jincheng-epigraphy.org/monument/JC-03626</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>晋城市高平市神农镇高平市神农镇羊头山神农庙</repository>
+            <idno type="localID">JC-03626</idno>
+          </msIdentifier>
+          <msContents>
+            <msItem class="http://www.eagle-network.eu/voc/typeins/lod/88">
+              <note type="inscriptionType">寺庙宗教</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <objectType ref="http://vocab.getty.edu/aat/300007023">地面立碑</objectType>
+                  <dimensions type="body" unit="cm">
+                    <height type="碑身高">170.0</height>
+                    <width>74.0</width>
+                    <depth>14.0</depth>
+                  </dimensions>
+                  <note type="subpartsDimensions">碑首高76厘米；碑首宽80厘米；碑首厚19厘米；座高48厘米；碑座长112厘米；碑座宽60厘米</note>
+                </support>
+                <condition ana="http://www.eagle-network.eu/voc/statepreserv/lod/10">
+                  <p>完好（原录：保存完好；存佚：存在）</p>
+                </condition>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate notBefore="2002" notAfter="2002" evidence="精确年">2002年</origDate>
+            </origin>
+            <provenance type="observed">
+              <p>高平市神农镇羊头山神农庙 (WGS84: 35.9254251, 112.9597088; 精度: 建筑参考点)</p>
+            </provenance>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface n="1" type="书影/拓片">
+      <graphic url="images/gaoping_lower_p0225_f01.webp"/>
+    </surface>
+    <surface n="2" type="书影/拓片">
+      <graphic url="images/gaoping_lower_p0225_f02.webp"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="edition">
+        <ab n="主体/未分面">复修神农庙碑记羊头山麓古有神农庙，创建年代不详。明清之世，曾改庙为寺。年深日久，殿宇坍塌，仅留残垣断柱，不目睹。盖闻炎帝神农氏为华夏始祖，羊头山为炎帝播尝草之所，山巅存神农城、井遗址，环山祠庙遍布；山左炎帝陵寝，山右见清白二泉及五谷畦，文化遗存不胜举。时农历辛巳年春，在高平市委书记鄢科武、市长王新等市领导的关注下，神农镇党委书记梁晋高、镇长牛惠军率先发起弘扬炎帝文化、开发旅游产业、发展地方经济之宏愿，博采贤智，组建炎帝故里基金会；又得晋城市计划委员会鼎力支持，合镇支村两委、工矿企业、全体民众各输资财，共计三百余万元，聘临汾、忻州古建工程队，竟修一年告竣。农历壬午年仲夏，复修后之神农庙又巍然重现于羊头山麓。壮观之山门，由原隐山冈后石坡上三间残墙扩为五间，殿堂雄伟，座落于劈山砌石新建五百平方米阔台上，并增设台阶直通神农广场；炎帝大殿高悬于神农洗药池龙头之上。同时新建东西展厅十二间、后大殿三间，复建大殿东西耳楼十二间，重妆塑像，彩绘梁栋，殿宇宏伟，金碧辉煌。全镇党员干部群众于农闲之时，义务上山修砌石阶两千余米，将神农庙与山上炎帝活动遗址遗迹连为一体；同时筹资二百余万元，新修山下十二公里专线旅游公路。至此，顺利完成羊头山炎帝文化名胜区第一期工程。值工程告竣之时，刻碑勒石，以昭后世。高平市神农镇人民政府立公元二〇〇二年七月十日</ab>
+      </div>
+      <div type="bibliography">
+        <p n="主体/未分面">三晋石刻大全：高平市卷下 书1025</p>
+      </div>
+      <div type="commentary">
+        <p source="三晋石刻大全">勒石于2002年7月10日。碑现存高平市神农镇家庄村神农庙内。螭首长方座，座高48、长112、宽60米；碑首高76、宽80、厚19厘米；碑身高170、宽74 14厘米。碑文记述羊头山古有神农庙，明清之际改庙寺。时至21世纪，殿宇坍塌，中共高平市委、高平市政及神农镇为弘扬炎帝文化、发展旅游事业，捐款筹资修神农庙之事。全文514字，楷体竖书，计15行，行字。碑首刻高浮雕双龙戏珠图，碑身两边刻缠枝卷草饰。保存完好。</p>
+      </div>
+    </body>
+  </text>
+</TEI>

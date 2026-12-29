@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "赵才墓志铭（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00495"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300266769",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "墓志葬具",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/event/production"
+      },
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完整"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00354"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "赵才墓志铭（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/linguistic/JC-00495-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/event/writing/JC-00495-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/linguistic/JC-00495-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "赵才墓志铭",
+      "crm:P1_is_identified_by": "JC-00495",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/92",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "墓葬哀祭"
+      },
+      "crm:P190_has_symbolic_content": "君讳才，魏地，泽州晋城县人也。燕地赵郡，柬之胄，后胤之苗裔。衿缨养国，冠盖相参，股肱辅廷，回词谢赵，随任洛州洛阳县令。\n\n祖讳尚，文韬六艺，武跨三秦，忠□剖窍，□肝真乃冰清玉洁，孤能让尺，白□相连，学晓九流，诸子无不吞纳。□任洛州银事参军。\n\n高祖辅翊朝章，股肱凤阙，九收红恩，选得陕州司马。\n\n君乃黎孤情素，□矢炎炷，参连谢能，并□隐澣，存于□羽，文清颜敬，孟子□而爱学，□仲仕时，人号弘锦，字关文，承荫揣谢，群僚□笃一司。\n\n何其偪人，不遇遘疾，缠疴弘瘵，日深，窆于泉路，春秋七十有一。\n\n赵郡楚谢，上成颜容。往任诸侯，魏烽五长，颜如司马，□媲阿阳。乾坤隔绝，阴阳永分，君臣义别，天性辞亲。独守旷野，狐兔为邻，坟观马鬣，墓□龙山，四望平川，烟霞雾起。\n\n其词曰：\n\n大唐上元元年岁次甲戌十月廿一日甲申，合葬泽州晋城县西北四十里史村左一里，东跨石门之□，西望肫岭之峰，南届方山，北连青□之□。其东菀约可以精萃木石，风围甚足雕用。恐年逝迫，海变桑田，镌石为言，以为记耳。\n\n书此铭者，东海童子。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/event/writing/JC-00495-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 唐上元元年（唐高宗））",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "唐上元元年（唐高宗）",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0674-01-01",
+        "crm:P82b_end_of_the_end": "0674-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "唐上元元年（唐高宗）",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0674-01-01",
+        "crm:P82b_end_of_the_end": "0674-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00354",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "泽州县金村镇府城村玉皇庙",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市泽州县金村镇 | 精度：建筑参考点",
+      "crm:P168_place_is_defined_by": "POINT(112.937019 35.546294)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/audit/722",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "跨书重合合并",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-06"
+      },
+      "crm:P3_has_note": "结论：并入重复条目 JC-06789（来源键：上:entry-00398）；依据：合并依据：唐上元元年(760)府城玉皇庙《赵才墓志铭》/《石铭(赵才墓志铭)》，简介逐字吻合；原行归档；原书地点异写：泽州县府城玉皇庙（置信度：已核实）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/audit/2300",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "OCR脚注残符清理",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-28"
+      },
+      "crm:P3_has_note": "结论：据《泽州碑刻大全》原图确认行内数字/B为上标圆圈脚注号OCR误识（已跳过JC-01084/JC-02976）。；依据：剔除 2 处上标脚注残符：谢9，、白9。（置信度：高）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00495/audit/2863",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "P0干支历法勘误（纠正原书86年误差）",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00495/text-feature/JC-00495-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-29"
+      },
+      "crm:P3_has_note": "结论：将JC-00495公元年由760正为674，dating_raw标为“唐上元元年（唐高宗）”并同步说明于简介。；依据：志文原文刻“大唐上元元年岁次甲戌十月廿一日甲申”，甲戌年且十月廿一日甲申严格对应唐高宗上元元年（674）；原三书均误按唐肃宗上元元年（760庚子）换算。（置信度：高）"
+    }
+  ]
+}

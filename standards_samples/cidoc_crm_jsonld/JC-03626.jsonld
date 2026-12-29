@@ -1,0 +1,128 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03626",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "复修神农庙碑记（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-03626"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "地面立碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626/text-feature/JC-03626-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626/event/production"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "碑身高",
+          "crm:P90_has_value": 170.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 74.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 14.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-01588"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03626/text-feature/JC-03626-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "复修神农庙碑记（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626/linguistic/JC-03626-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626/event/writing/JC-03626-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03626/linguistic/JC-03626-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "复修神农庙碑记",
+      "crm:P1_is_identified_by": "JC-03626",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "复修神农庙碑记\n\n羊头山麓古有神农庙，创建年代不详。明清之世，曾改庙为寺。年深日久，殿宇坍塌，仅留残垣断柱，不目睹。盖闻炎帝神农氏为华夏始祖，羊头山为炎帝播尝草之所，山巅存神农城、井遗址，环山祠庙遍布；山左炎帝陵寝，山右见清白二泉及五谷畦，文化遗存不胜举。\n\n时农历辛巳年春，在高平市委书记鄢科武、市长王新等市领导的关注下，神农镇党委书记梁晋高、镇长牛惠军率先发起弘扬炎帝文化、开发旅游产业、发展地方经济之宏愿，博采贤智，组建炎帝故里基金会；又得晋城市计划委员会鼎力支持，合镇支村两委、工矿企业、全体民众各输资财，共计三百余万元，聘临汾、忻州古建工程队，竟修一年告竣。\n\n农历壬午年仲夏，复修后之神农庙又巍然重现于羊头山麓。壮观之山门，由原隐山冈后石坡上三间残墙扩为五间，殿堂雄伟，座落于劈山砌石新建五百平方米阔台上，并增设台阶直通神农广场；炎帝大殿高悬于神农洗药池龙头之上。同时新建东西展厅十二间、后大殿三间，复建大殿东西耳楼十二间，重妆塑像，彩绘梁栋，殿宇宏伟，金碧辉煌。\n\n全镇党员干部群众于农闲之时，义务上山修砌石阶两千余米，将神农庙与山上炎帝活动遗址遗迹连为一体；同时筹资二百余万元，新修山下十二公里专线旅游公路。\n\n至此，顺利完成羊头山炎帝文化名胜区第一期工程。值工程告竣之时，刻碑勒石，以昭后世。\n\n高平市神农镇人民政府立\n\n公元二〇〇二年七月十日"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03626/event/writing/JC-03626-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 2002年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626/text-feature/JC-03626-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2002年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "2002-01-01",
+        "crm:P82b_end_of_the_end": "2002-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-03626/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-03626"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2002年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "2002-01-01",
+        "crm:P82b_end_of_the_end": "2002-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-01588",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "高平市神农镇羊头山神农庙",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市高平市神农镇 | 精度：建筑参考点",
+      "crm:P168_place_is_defined_by": "POINT(112.9597088 35.9254251)"
+    }
+  ]
+}

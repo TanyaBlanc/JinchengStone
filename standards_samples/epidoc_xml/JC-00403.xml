@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="zh">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>西巷观音堂第三期工程功德碑</title>
+        <respStmt>
+          <resp>Digital Epigraphy Standardization</resp>
+          <name>晋城碑刻数据库项目组</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>晋城碑刻数据库</authority>
+        <idno type="filename">JC-00403</idno>
+        <idno type="URI">https://jincheng-epigraphy.org/monument/JC-00403</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>晋城市城区南街街道城区南街街道西巷观音堂</repository>
+            <idno type="localID">JC-00403</idno>
+          </msIdentifier>
+          <msContents>
+            <msItem class="http://www.eagle-network.eu/voc/typeins/lod/88">
+              <note type="inscriptionType">寺庙宗教</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <objectType ref="http://vocab.getty.edu/aat/300007023">地面立碑</objectType>
+                  <material ref="http://vocab.getty.edu/aat/300011286">石灰岩（俗称青石）</material>
+                  <dimensions type="body" unit="cm">
+                    <height type="通高">171.0</height>
+                    <width>70.0</width>
+                    <depth>10.0</depth>
+                  </dimensions>
+                  <note type="subpartsDimensions">座高15厘米；碑座宽80厘米；碑座厚40厘米</note>
+                </support>
+                <condition ana="http://www.eagle-network.eu/voc/statepreserv/lod/10">
+                  <p>完好（原录：保存完好；存佚：存在）</p>
+                </condition>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate notBefore="2006" notAfter="2006" evidence="精确年">2006年</origDate>
+            </origin>
+            <provenance type="observed">
+              <p>城区南街街道西巷观音堂 (WGS84: 35.494882, 112.834912; 精度: 建筑参考点)</p>
+            </provenance>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface n="1" type="书影/拓片">
+      <graphic url="images/chengqu_p0573_f01.webp"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="edition">
+        <ab n="主体/未分面">西巷观音堂第三期工程功德碑王小梅叁万元，李小兰伍佰元，刘荣堂伍佰元。杜改仙贰佰伍拾元，杜仙花贰佰伍拾元，来文香贰佰伍拾元，李荣花贰佰元。孔桂花壹佰伍拾元，苗陆军壹佰伍拾元。闫金全壹佰元，张金菊壹佰元，林保顺壹佰元，李峰壹佰元，李霞壹佰元，李波壹佰元，李肖壹佰元，赵浦娥壹佰元，李鹏祥壹佰元，李鹏飞壹佰元，赵断林壹佰元，王改改壹佰元，孔雪花壹佰元，解根旺壹佰元，牛真仙壹佰元，续翠英壹佰元，杜秋娥壹佰元，郭生荣壹佰元，郭发林壹佰元，吴胜利壹佰元，连小平壹佰元，王玉梅壹佰元，程录生壹佰元，小吴壹佰元，冯国庆壹佰元，赵双印壹佰元，杜鱼壹佰元，高乙启壹佰元，郭建平壹佰元，李云芳壹佰元，郎东元壹佰元，李小花壹佰元，王巧英壹佰元，原海棠壹佰元，卫小林壹佰元。徐小改伍拾元，宋昌伍拾元，孙燕伍拾元，耿续花伍拾元，申建国伍拾元，申海兵伍拾元，申建清伍拾元，刘桂兰伍拾元，李巧仙伍拾元，申瑞琴伍拾元。公元贰零零陆年丙戌玖月拾陆日立。</ab>
+      </div>
+      <div type="bibliography">
+        <p n="主体/未分面">三晋石刻大全：晋城市城区卷 书543</p>
+      </div>
+      <div type="commentary">
+        <p source="三晋石刻大全">勒石于2006年9月16日。现存于晋城市城区南街街道办事处西巷社区观音堂内。圆首长方座青石碑，身首一体，通高171、宽70、厚10厘米，座高15、宽80、厚40米。碑头镌刻龙凤图案，碑身周边镌刻卷草纹饰。碑记西巷观音堂三期工程捐资情况。碑文楷体竖书，共324字，计14行，行30字。保存完好。</p>
+      </div>
+    </body>
+  </text>
+</TEI>

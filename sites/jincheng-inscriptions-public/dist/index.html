@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f1">
+  <meta name="description" content="检索与浏览晋城地区碑刻条目、著录信息及经过精度判定的参考坐标。">
+  <title>晋城石刻数据库｜公开展示版</title>
+  <link rel="icon" href="favicon.svg?v=8dcb681baa7d" type="image/svg+xml">
+  <link rel="preload" href="vendor/source-han-serif/SourceHanSerifSC-VF.ttf.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="vendor/osm/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css?v=ad59e76c6531">
+  <script defer src="vendor/leaflet.js"></script>
+  <script defer src="vendor/osm/maplibre-gl.js"></script>
+  <script defer src="vendor/osm/leaflet-maplibre-gl.js"></script>
+  <script defer src="osm.js"></script>
+  <script defer src="vendor/opencc/characters.js"></script>
+  <script defer src="local-maps.js?v=dfad18eb1f37"></script>
+  <script defer src="corrections.js?v=8fdb60588f0d"></script>
+  <script defer src="new-entry.js?v=025d3d70632b"></script>
+  <script defer src="app.js?v=c172c5fbf437"></script>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <!-- 暖白底。分开处理暖色道路和冷色水系，取较亮的色值，保留地名对比度。 -->
+      <filter id="amap-paper" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feColorMatrix in="SourceGraphic" result="roads" values="
+          .95 .01 0   0 .035
+          .52 .44 0   0 .027
+          .29 .31 .36 0 .016
+          0   0   0   1 0"/>
+        <feColorMatrix in="SourceGraphic" result="water" values="
+          .65 .31 0   0 .035
+          0   .71 .25 0 .027
+          0   .12 .84 0 .016
+          0   0   0   1 0"/>
+        <feBlend in="roads" in2="water" mode="lighten"/>
+      </filter>
+      <!-- 天地图 vec 的紫色高速路转浅金色，cva 注记独立绘制。 -->
+      <filter id="tdt-paper" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feColorMatrix in="SourceGraphic" result="land" values="
+          .94 .05 -.07 0 .072
+          .09 .73 .09 0 .085
+          .08 -.15 .98 0 .093
+          0   0   0   1 0"/>
+        <feColorMatrix in="SourceGraphic" result="highways" values="
+          0 0 0 0 .94
+          0 0 0 0 .79
+          0 0 0 0 .54
+          5 -7 2 0 0"/>
+        <feComposite in="highways" in2="land" operator="atop"/>
+      </filter>
+      <!-- OpenTopoMap 在第 11 级切换为浅底等高线，分级处理明暗。 -->
+      <filter id="topo-regional" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feColorMatrix values="
+          .56 .39 .05 0 0
+          .22 .73 .05 0 0
+          .10 .37 .53 0 0
+          0 0 0 1 0"/>
+        <feComponentTransfer result="terrain">
+          <feFuncR type="table" tableValues=".15 .31 .50 .65 .755 .85 .925 .974 1"/>
+          <feFuncG type="table" tableValues=".17 .36 .575 .72 .81 .885 .94 .972 .995"/>
+          <feFuncB type="table" tableValues=".16 .325 .51 .63 .72 .805 .87 .93 .965"/>
+        </feComponentTransfer>
+        <feColorMatrix in="SourceGraphic" result="water" values="
+          0 0 0 0 .285
+          0 0 0 0 .55
+          0 0 0 0 .72
+          -1.8 -.6 2.4 0 -.04"/>
+        <feComposite in="water" in2="terrain" operator="atop"/>
+      </filter>
+      <filter id="topo-detail" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feColorMatrix values="
+          .75 .20 .05 0 0
+          .12 .81 .07 0 0
+          .08 .23 .69 0 0
+          0 0 0 1 0"/>
+        <feComponentTransfer result="terrain">
+          <feFuncR type="table" tableValues=".135 .345 .56 .766 1"/>
+          <feFuncG type="table" tableValues=".154 .37 .584 .776 .993"/>
+          <feFuncB type="table" tableValues=".14 .34 .528 .71 .951"/>
+        </feComponentTransfer>
+        <feColorMatrix in="SourceGraphic" result="water" values="
+          0 0 0 0 .285
+          0 0 0 0 .55
+          0 0 0 0 .72
+          -1.8 -.6 2.4 0 -.04"/>
+        <feComposite in="water" in2="terrain" operator="atop"/>
+      </filter>
+    </defs>
+  </svg>
+  <div id="app"><div class="loading">正在载入晋城石刻数据库…</div></div>
+</body>
+</html>

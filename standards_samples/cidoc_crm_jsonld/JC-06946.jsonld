@@ -1,0 +1,103 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-06946",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "浮山摩崖（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-06946"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "摩崖石刻",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/190"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946/text-feature/JC-06946-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946/event/production"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-03363"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-06946/text-feature/JC-06946-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "浮山摩崖（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946/linguistic/JC-06946-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946/event/writing/JC-06946-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-06946/linguistic/JC-06946-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "浮山摩崖",
+      "crm:P1_is_identified_by": "JC-06946",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/112",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "诗文题咏与书画"
+      },
+      "crm:P190_has_symbolic_content": "（待补录全文）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-06946/event/writing/JC-06946-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 清嘉庆十五年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946/text-feature/JC-06946-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清嘉庆十五年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1810-01-01",
+        "crm:P82b_end_of_the_end": "1810-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-06946/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-06946"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清嘉庆十五年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1810-01-01",
+        "crm:P82b_end_of_the_end": "1810-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-03363",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "泽州县金村镇浮山街村（浮山北壁邻近参考）",
+      "crm:P2_has_type": "书载地点",
+      "crm:P3_has_note": "晋城市泽州县金村镇 | 精度：邻近村级参考（浮山北壁待核）",
+      "crm:P168_place_is_defined_by": "POINT(112.974654 35.484747)"
+    }
+  ]
+}

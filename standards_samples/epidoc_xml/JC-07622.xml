@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="zh">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>大井头造像碑</title>
+        <respStmt>
+          <resp>Digital Epigraphy Standardization</resp>
+          <name>晋城碑刻数据库项目组</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>晋城碑刻数据库</authority>
+        <idno type="filename">JC-07622</idno>
+        <idno type="URI">https://jincheng-epigraphy.org/monument/JC-07622</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>晋城市泽州县柳树口镇大井头村</repository>
+            <idno type="localID">JC-07622</idno>
+          </msIdentifier>
+          <msContents>
+            <msItem class="http://www.eagle-network.eu/voc/typeins/lod/88">
+              <note type="inscriptionType">寺庙宗教</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <objectType ref="http://vocab.getty.edu/aat/300007023">造像及造像碑</objectType>
+                  <material ref="http://vocab.getty.edu/aat/300011286">石灰岩</material>
+                  <dimensions type="body" unit="cm">
+                    <height type="高">90.0</height>
+                    <width>53.0</width>
+                    <depth>20.0</depth>
+                  </dimensions>
+                  <note type="subpartsDimensions">宽0.59米</note>
+                </support>
+                <condition ana="http://www.eagle-network.eu/voc/statepreserv/lod/12">
+                  <p>断裂已修复（原录：拼接后基本完整；存佚：存在）</p>
+                </condition>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate notBefore="0581" notAfter="0618" evidence="考证推断区间">隋代（风格断代；右下角“唐天历七年”为后人新刻伪款）</origDate>
+            </origin>
+            <provenance type="observed">
+              <p>大井头村 (WGS84: 35.49087, 113.16285; 精度: 村级参考)</p>
+            </provenance>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition">
+        <ab n="主体/未分面">
+          <note>（尚无全文录文，待后续补录）</note>
+        </ab>
+      </div>
+      <div type="bibliography">
+        <p n="主体/未分面">晋城文物通览遗址墓葬石窟造像卷：书页283</p>
+      </div>
+      <div type="commentary">
+        <p source="晋城文物通览">大井头造像碑位于泽州县柳树口镇大井头村广生祠正殿内。为隋代造像风格。碑为石灰岩质，已断为三块，但拼接后基本完整。总高0.9米，顶部宽0.53米，底部宽0.59米，厚0.20米。碑首有3道龙形脊，造像主要分布于碑正面的中上部，两侧上部也凿有浅龛，龛内有坐佛造像一尊，现只存右侧造像。主造像位于碑正面中上部，佛龛两侧饰以垂帐，中间镌刻一佛二菩萨像，佛像结跏趺坐于仰莲之上，双手施定印，面部略丰满，姿态端庄，身后刻有椭圆形背光，佛座下两侧为一对护法兽。两侧菩萨躯体修长，头戴宝冠。主龛上部雕飞天、伽陵频伽鸟等，造型生动活泼。在主龛右下角可以清楚地看到“唐天历七年镌刻圣像”的题记，有新刻痕迹，经考证，唐代并无“天历”年号，此为后人新刻。题记边有旧刻题记，已漫漶不清。</p>
+      </div>
+    </body>
+  </text>
+</TEI>

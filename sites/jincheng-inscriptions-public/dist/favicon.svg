@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <g id="logo-marks" fill="#B13320">
+    <path id="mark-top-left" d="M 190 172 L 473 172 L 420 253 L 251 253 Q 237 253 237 267 L 237 463 L 147 534 L 147 215 Z"/>
+    <path id="mark-middle" d="M 387 385 L 676 385 L 623 466 L 450 466 Q 436 466 436 480 L 436 681 L 344 754 L 344 428 Z"/>
+    <path id="mark-bottom-right" d="M 832 439 L 832 785 L 797 821 L 473 821 L 529 739 L 724 739 Q 738 739 738 725 L 738 511 Z"/>
+  </g>
+</svg>

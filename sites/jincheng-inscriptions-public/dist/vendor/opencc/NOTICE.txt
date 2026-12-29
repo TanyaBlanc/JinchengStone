@@ -1,0 +1,7 @@
+OpenCC-Python
+Copyright 2016
+
+This product includes dictionary data and configurations developed by
+[OpenCC](https://github.com/BYVoid/OpenCC).
+
+TSCharacters.txt converted to a JavaScript lookup table with first-choice BMP mappings only.

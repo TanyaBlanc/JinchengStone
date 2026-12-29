@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="zh">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>赵才墓志铭</title>
+        <respStmt>
+          <resp>Digital Epigraphy Standardization</resp>
+          <name>晋城碑刻数据库项目组</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>晋城碑刻数据库</authority>
+        <idno type="filename">JC-00495</idno>
+        <idno type="URI">https://jincheng-epigraphy.org/monument/JC-00495</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>晋城市泽州县金村镇泽州县金村镇府城村玉皇庙</repository>
+            <idno type="localID">JC-00495</idno>
+          </msIdentifier>
+          <msContents>
+            <msItem class="http://www.eagle-network.eu/voc/typeins/lod/92">
+              <note type="inscriptionType">墓葬哀祭</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <objectType ref="http://vocab.getty.edu/aat/300266769">墓志葬具</objectType>
+                </support>
+                <condition ana="http://www.eagle-network.eu/voc/statepreserv/lod/10">
+                  <p>完好（原录：保存完整；存佚：存在）</p>
+                </condition>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate notBefore="0674" notAfter="0674" evidence="精确年">唐上元元年（唐高宗）</origDate>
+            </origin>
+            <provenance type="observed">
+              <p>泽州县金村镇府城村玉皇庙 (WGS84: 35.546294, 112.937019; 精度: 建筑参考点)</p>
+            </provenance>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition">
+        <ab n="主体/未分面">
+          君讳才，魏地，泽州晋城县人也。燕地赵郡，柬之胄，后胤之苗裔。衿缨养国，冠盖相参，股肱辅廷，回词谢赵，随任洛州洛阳县令。祖讳尚，文韬六艺，武跨三秦，忠
+          <gap reason="lost" quantity="1" unit="character"/>
+          剖窍，
+          <gap reason="lost" quantity="1" unit="character"/>
+          肝真乃冰清玉洁，孤能让尺，白
+          <gap reason="lost" quantity="1" unit="character"/>
+          相连，学晓九流，诸子无不吞纳。
+          <gap reason="lost" quantity="1" unit="character"/>
+          任洛州银事参军。高祖辅翊朝章，股肱凤阙，九收红恩，选得陕州司马。君乃黎孤情素，
+          <gap reason="lost" quantity="1" unit="character"/>
+          矢炎炷，参连谢能，并
+          <gap reason="lost" quantity="1" unit="character"/>
+          隐澣，存于
+          <gap reason="lost" quantity="1" unit="character"/>
+          羽，文清颜敬，孟子
+          <gap reason="lost" quantity="1" unit="character"/>
+          而爱学，
+          <gap reason="lost" quantity="1" unit="character"/>
+          仲仕时，人号弘锦，字关文，承荫揣谢，群僚
+          <gap reason="lost" quantity="1" unit="character"/>
+          笃一司。何其偪人，不遇遘疾，缠疴弘瘵，日深，窆于泉路，春秋七十有一。赵郡楚谢，上成颜容。往任诸侯，魏烽五长，颜如司马，
+          <gap reason="lost" quantity="1" unit="character"/>
+          媲阿阳。乾坤隔绝，阴阳永分，君臣义别，天性辞亲。独守旷野，狐兔为邻，坟观马鬣，墓
+          <gap reason="lost" quantity="1" unit="character"/>
+          龙山，四望平川，烟霞雾起。其词曰：大唐上元元年岁次甲戌十月廿一日甲申，合葬泽州晋城县西北四十里史村左一里，东跨石门之
+          <gap reason="lost" quantity="1" unit="character"/>
+          ，西望肫岭之峰，南届方山，北连青
+          <gap reason="lost" quantity="1" unit="character"/>
+          之
+          <gap reason="lost" quantity="1" unit="character"/>
+          。其东菀约可以精萃木石，风围甚足雕用。恐年逝迫，海变桑田，镌石为言，以为记耳。书此铭者，东海童子。
+        </ab>
+      </div>
+      <div type="bibliography">
+        <p n="主体/未分面">三晋石刻大全：泽州县卷上 书10；泽州碑刻大全：第2册 书231–232；晋城文物通览碑刻卷上：书页184</p>
+      </div>
+      <div type="commentary">
+        <p source="三晋石刻大全">唐上元元年(760)勒石。现存府城玉皇庙。</p>
+        <p source="泽州碑刻大全">碑存府城村玉皇庙。勒石于唐上元元年(760)。碑记名字叫才的泽州晋城人生平。保存完整。</p>
+        <p source="晋城文物通览">勒石于唐上元元年(760)。现存泽州县府城玉皇庙。</p>
+        <p type="audit:跨书重合合并">[2026-12-06] 并入重复条目 JC-06789（来源键：上:entry-00398）；依据：合并依据：唐上元元年(760)府城玉皇庙《赵才墓志铭》/《石铭(赵才墓志铭)》，简介逐字吻合；原行归档；原书地点异写：泽州县府城玉皇庙</p>
+        <p type="audit:OCR脚注残符清理">[2026-12-28] 据《泽州碑刻大全》原图确认行内数字/B为上标圆圈脚注号OCR误识（已跳过JC-01084/JC-02976）。；依据：剔除 2 处上标脚注残符：谢9，、白9。</p>
+        <p type="audit:P0干支历法勘误（纠正原书86年误差）">[2026-12-29] 将JC-00495公元年由760正为674，dating_raw标为“唐上元元年（唐高宗）”并同步说明于简介。；依据：志文原文刻“大唐上元元年岁次甲戌十月廿一日甲申”，甲戌年且十月廿一日甲申严格对应唐高宗上元元年（674）；原三书均误按唐肃宗上元元年（760庚子）换算。</p>
+      </div>
+    </body>
+  </text>
+</TEI>

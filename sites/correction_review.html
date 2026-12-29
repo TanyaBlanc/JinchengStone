@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>共建审核 · 晋城石刻数据库</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:22px;max-width:1170px;font:15px/1.65 "PingFang SC",sans-serif;color:#28241f;background:#f8f6f2}
+h1,h2,h3{font-family:"Songti SC",serif;margin:10px 0}
+small,aside{color:#675f56}
+header,nav,form{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header button,a{margin-left:auto}
+a,b,#message{color:#9e2719}
+input,select,button,textarea{font:inherit;color:inherit;border:1px solid #d8d1c7;border-radius:4px;background:white;padding:7px 12px;max-width:100%}
+button{cursor:pointer}
+button:hover,button.active{background:#f6ebe2}
+nav{margin:20px 0}
+main{display:grid;grid-template-columns:310px 1fr;gap:22px}
+section{max-height:75vh;overflow:auto}
+section button{width:100%;text-align:left;white-space:pre-line;margin-bottom:6px;overflow-wrap:anywhere}
+article{min-width:0;padding:22px;border:1px solid #e4ddd2;background:#fffefa;overflow-wrap:anywhere;border-radius:5px}
+pre{font:inherit;white-space:pre-wrap;max-height:250px;overflow:auto;background:#f7f5ef;padding:12px}
+textarea{width:100%}
+form button{background:#98251a;color:white}
+form button:hover{background:#721c13}
+@media(max-width:720px){main{display:block}section{max-height:200px}article{padding:12px}}
+.entry-candidate{border-top:1px solid #ddd;padding:10px 0}.entry-candidate small{display:block}summary{cursor:pointer;color:#9e2719}details{margin:16px 0}</style>
+<header><h1>共建审核</h1><small>晋城石刻数据库 · 本机工作台</small><button id="reload">刷新列表</button></header>
+<aside>审核结论仅写入投稿库。采纳后仍须由编辑核校并合入主库。</aside>
+<details id="mail-settings"><summary>回执邮箱设置　<span id="mail-status"></span></summary>
+<p>验证成功后，将自动发送排队中的回执和后续回执。授权码仅在本次服务运行期间有效，重启服务后需重新启用。</p>
+<form id="smtp" method="post" autocomplete="off">
+<label>管理员邮箱 <input name="sender" type="email" required></label>
+<label>SMTP 服务器 <input name="host" required placeholder="smtp.example.org"></label>
+<label>加密方式 <select name="port"><option value="465">SSL/TLS · 465</option><option value="587">STARTTLS · 587</option></select></label>
+<label>登录名 <input name="username" placeholder="默认使用管理员邮箱"></label>
+<label>邮箱授权码 <input type="password" name="password" autocomplete="new-password" required></label>
+<button>验证并启用发信</button><button type="button" id="pause">暂停发信</button>
+</form><p role="status" id="smtp-info"></p></details>
+<nav><select id="kind"  aria-label="投稿类型"><option>全部投稿</option><option>补充照片</option><option>信息纠错</option><option>新增石刻</option></select><select id="filter" aria-label="筛选状态"></select><input id="query" placeholder="题名、条目号、投稿编号或署名"><span id="count"></span></nav>
+<p role="status" id="message"></p>
+<main><section></section><article></article></main>
+<script src="/new-entry.js"></script>
+<script src="/corrections.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const token=location.hash.slice(1)||sessionStorage.getItem('reviewKey');
+if(token)sessionStorage.setItem('reviewKey',token);
+history.replaceState(null,'',location.pathname);
+let data,selected;
+async function configure(settings){
+  const form=$('#smtp');
+  const msg=$('#smtp-info');
+  form.querySelectorAll('button').forEach(b=>b.disabled=true);
+  msg.textContent='正在更新…';
+  try{
+    await Corrections.request('/__mail',settings,token||'');
+    msg.textContent=settings.pause?'已暂停，待发回执将保留。':'发信已启用。';
+    await load();
+  }catch(e){msg.textContent=e.message}
+  finally{
+    form.elements.password.value='';
+    form.querySelectorAll('button').forEach(b=>b.disabled=false);
+  }
+}
+$('#smtp').onsubmit=e=>{e.preventDefault();configure(Object.fromEntries(new FormData(e.target)))};
+$('#pause').onclick=()=>configure({pause:true});
+const time=s=>new Date(s.replace(' ','T')+'Z').toLocaleString('zh-CN');
+async function load(){
+  try{
+    data=await Corrections.request('/__inbox',{},token||'');
+    $('#mail-status').textContent=(data.sender||'未启用')+' · 待发送 '+data.mail.filter(m=>m.state==='待发送').length+' · 失败 '+data.mail.filter(m=>m.state==='发送失败').length;
+    const filter=$('#filter');
+    if(!filter.options.length)for(const status of ['全部状态',...data.states])filter.add(new Option(status,status));
+    render();
+  }catch(e){$('#message').textContent=e.message}
+}
+let pictureUrl;
+async function showPhoto(r,article){
+  const frame=document.createElement('div');
+  article.append(frame);
+  const image=new Image(), button=document.createElement('button');
+  image.alt='现场照片';
+  image.style='display:block;width:100%;max-height:450px;object-fit:contain;background:#f7f5ef;margin:10px 0';
+  frame.append(image,button);
+  async function fetchPicture(full){
+    button.disabled=true;
+    button.textContent='载入中…';
+    try{
+      const response=await fetch('/__picture',{method:'POST',headers:{
+        'X-Local-Preview':'1','X-Review-Key':token,'Content-Type':'application/json'
+      },body:JSON.stringify({id:r.id,full})});
+      if(!response.ok)throw Error();
+      const blob=await response.blob();
+      if(!frame.isConnected)return;
+      URL.revokeObjectURL(pictureUrl);
+      pictureUrl=URL.createObjectURL(blob);
+      image.src=pictureUrl;
+      if(full){
+        const link=document.createElement('a');
+        link.target='_blank';link.rel='noopener';link.href=pictureUrl;link.textContent='打开高清照片 ↗';
+        button.replaceWith(link);
+        image.style.maxHeight='none';
+      }else button.textContent='载入高清照片';
+    }catch{button.textContent='载入失败，重试'}
+    finally{button.disabled=false}
+  }
+  button.onclick=()=>fetchPicture(true);
+  await fetchPicture(false);
+}
+function render(){
+  URL.revokeObjectURL(pictureUrl);
+  const kind=$('#kind').selectedIndex;
+  const section=$('section'),article=$('article'),filter=$('#filter');
+  const q=$('#query').value.trim().toLowerCase();
+  const rows=data.rows.filter(r=>(!kind||kind===(r.field==='photo'?1:r.field==='new'?3:2))&&(!filter.selectedIndex||r.status===filter.value)&&
+    [r.title,r.receipt,r.entry,r.author].some(v=>v.toLowerCase().includes(q)));
+  $('#count').textContent=rows.length+' 条 · 全部待审核 '+data.rows.filter(r=>r.status==='待审核').length+' 条';
+  section.replaceChildren();
+  const current=rows.find(r=>r.id===selected)||rows[0];
+  if(!current){article.textContent='暂无符合条件的投稿。';return}
+  selected=current.id;
+  for(const r of rows){
+    const button=document.createElement('button');
+    button.textContent=r.entry+'　'+r.status+'\n'+r.title+'\n'+(r.field==='new'?'新增石刻':Corrections.label(r.field))+' · '+(r.author||'匿名');
+    if(selected===r.id)button.className='active';
+    button.onclick=()=>{selected=r.id;$('#message').textContent='';render()};
+    section.append(button);
+  }
+  const r=current;
+  article.replaceChildren();
+  function add(tag,text){
+    const el=document.createElement(tag);el.textContent=text;article.append(el);return el;
+  }
+  add('small',r.receipt+'　'+time(r.created)+'　'+(r.author||'匿名'));
+  add('h2',r.entry+' · '+r.title);
+  if(r.field==='new'){
+    const info=JSON.parse(r.details);
+    for(const [key,label] of Object.entries(NewEntry.fields)){
+      if(info[key])add('pre',label+'　'+info[key]);
+    }
+    if(r.permission){
+      showPhoto(r,article);
+      add('small',r.permission);
+    }
+    const box=add('details','');
+    const summary=document.createElement('summary');
+    summary.textContent='投稿时查重结果 · 点击展开';
+    box.append(summary);
+    const results=document.createElement('div');
+    box.append(results);
+    NewEntry.candidates(results,JSON.parse(r.matches));
+    const related=data.rows.filter(other=>other.id!==r.id&&other.field==='new'&&
+      (other.title===r.title||other.suggestion===r.suggestion));
+    for(const other of related)add('p','同名或同地点投稿　'+other.entry+' '+other.title+' '+other.status);
+  }else{
+  const link=add('a','查看原条目 ↗');
+  link.href='/#/entry/'+encodeURIComponent(r.entry);link.target='_blank';link.rel='noopener';
+  add('p',r.face+'　/　'+(r.field==='new'?'新增石刻':Corrections.label(r.field))+'　/　'+r.status);
+  if(r.field==='photo'){
+    add('b',[r.suggestion,r.taken||'日期不详',r.width+' × '+r.height].join(' · '));
+    showPhoto(r,article);
+    add('p','摄影者　'+(r.author||'匿名'));
+    add('small',r.permission);
+    if(r.evidence)add('pre',r.evidence);
+  }else for(const [title,text] of [['投稿时原值',r.original],['建议改为',r.suggestion],['修改依据',r.evidence]]){
+    add('b',title);add('pre',text||'未著录');
+  }
+  }
+  for(const log of data.history.filter(log=>log.submission===r.id)){
+    add('small',time(log.at)+'　'+log.reviewer+'　'+log.status);add('pre',log.note);
+  }
+  if(r.email){
+    add('h3','邮件回执');
+    add('p',r.email);
+    for(const mail of data.mail.filter(m=>m.submission===r.id)){
+      add('p',(mail.revision?'审核 · '+mail.outcome:'投稿')+'　'+mail.state+' '+(mail.sent?time(mail.sent):mail.error));
+      if(mail.reply)add('pre',mail.reply);
+      if(mail.state==='发送失败'){
+        const retry=add('button','重新排队');
+        retry.onclick=async()=>{await Corrections.request('/__retry',{id:mail.id},token);await load()};
+      }
+    }
+  }else add('small','未填写邮箱，无需发送回执。');
+  add('h3','记录审核结果');
+  const form=add('form','');
+  form.innerHTML='<select name="status" aria-label="处理状态" required><option value="">选择处理状态</option></select><input name="reviewer" maxlength="60" placeholder="审核人" required><textarea name="note" rows="3" maxlength="2000" placeholder="内部审核意见（必填，不发送）" required></textarea><button>保存审核记录</button>';
+  if(r.email){
+    const reply=document.createElement('textarea');
+    reply.name='reply';reply.maxLength=2000;reply.rows=3;
+    reply.placeholder='给投稿人的回复（选填）。保存后将发送审核状态及此处内容。';
+    form.querySelector('button').before(reply);
+  }
+  for(const status of data.states)form.elements.status.add(new Option(status,status));
+  form.elements.reviewer.value=sessionStorage.getItem('reviewer')||'';
+  form.onsubmit=async e=>{
+    e.preventDefault();
+    const values=Object.fromEntries(new FormData(form));
+    form.querySelector('button').disabled=true;
+    try{
+      await Corrections.request('/__decide',{id:r.id,revision:r.revision,...values},token);
+      sessionStorage.setItem('reviewer',values.reviewer);
+      $('#message').textContent=r.receipt+' 已记录为「'+values.status+'」';
+      await load();
+    }catch(e){$('#message').textContent=e.message}
+    finally{form.querySelector('button').disabled=false;window.scrollTo(0,0)}
+  };
+}
+$('#kind').onchange=$('#filter').onchange=$('#query').oninput=()=>{if(data)render()};
+$('#reload').onclick=()=>{$('#message').textContent='';load()};
+load();
+</script></html>

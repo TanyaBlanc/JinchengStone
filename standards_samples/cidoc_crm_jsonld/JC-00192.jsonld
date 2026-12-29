@@ -1,0 +1,170 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "太和寨鸣凤班修路碑记（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00192"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "地面立碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/text-feature/JC-00192-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩（俗称青石）"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "通高",
+          "crm:P90_has_value": 244.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 86.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 14.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "轻中度残损/风化",
+        "crm:P3_has_note": "剥泐严重"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00001"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/text-feature/JC-00192-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "太和寨鸣凤班修路碑记（刻面：碑额；碑阳；碑阴）",
+      "crm:P2_has_type": "碑额；碑阳；碑阴",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/linguistic/JC-00192-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/event/writing/JC-00192-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/linguistic/JC-00192-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "太和寨鸣凤班修路碑记",
+      "crm:P1_is_identified_by": "JC-00192",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/107",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "公共营建与记事"
+      },
+      "crm:P190_has_symbolic_content": "（碑额）\n流芳百世\n\n（碑阳）\n\n太和寨鸣凤班修路碑记\n\n郡东四十里有珏山，崇□□□□□□□，两峰而驰，奔云耸凭，出入于灵踪；云旗飘渺，任□来于仙侣；笙鹤蹁跹，苍翠诡状，绮绾秀错。故志所载吐月之景者，殆天钟秀于是，而为泽州之胜□□□□□□也。\n\n山之下，丹溪环绕，砰湃潆洄；溪之西至穴□洼□，峦耸翠而青莲寺当其垠焉。每岁春，遐迩之贵游仕宦、农工商贾，以及老稚男女之朝山进香，通□□□□□绝者，□由乎此而过焉。所病者，上自青莲，下及丹水□间，石磴崎岖，为艰阻者，每多蹲踞之忧，不无颠蹶之患。\n\n岁在丁丑，郡之鸣凤班众等慨然有平理□□□□所用，募及四方乐输者，皆欣然愿出囊资，共成盛举。于口得金若干，遂命役因其故址而斥大之，相险隘之甚者，又改而开拓之，积其长约里许。视昔之忧蹲□□□者，无不履康庄而乐荡平矣。\n\n工既竣，嘱予作文以志。予□感而叹曰：异乎！凡人之情，莫不欲去危而就安，而囊之甘心履危者，岂姑息而不思耶？抑斯路之遭□□时耶？而今兹之接迹而来、联肩而往者，或一念珏山之神有所阴感，而斯路之遭甫得其时，而成者耶？然而鸣凤班之好善，与夫四方之乐输者，是又焉能若□□？爰勒诸贞珉，永垂不朽。俾后之视今，亦犹今之视昔，庶斯路之□不废也，非仅徒不没人善之意云。\n\n庚申恩贡生、候选教谕屏□李和中撰文；阳城县儒学生员法□陈焕新书丹。\n\n（施财姓名略）\n\n嘉庆二十三岁□丁丑葭月上浣谷旦立。玉工史建让、孟可富同镌。\n\n（碑阴）\n\n重修青莲寺玄帝殿碑记\n\n庙者，貌也；有其举之，莫敢废也。青莲为凤邑第一大观，南面珏山，双峰并峙，上有玄武金殿。年年上巳节前，善男信女四方云集，香烟之盛，拟武当焉。寺之西院玄武殿□，即珏山之后宫也。\n\n近因风风雨雨，颓圮日甚，人人恻然，彼此以目。有鸣凤班者，行戏四十余年矣，每岁仲春念六日，合班进香，信宿寺中，或供灯，或献帐，率以为常。班众议曰：“金像森严，殿宇就倾，此亟事也。吾辈不□以小善废大功。”于是集资□兼募化，立志重修。\n\n不五年而工程告竣。予喜其善念之诚，而殿宇涣然重新也，爰为之笔其事焉。是为序。\n\n吏部候选儒学复设教谕、乙酉科拔贡乔乐耕撰书。\n\n（施财姓名略）\n\n大清道光九年九月□□一日，鸣凤班合班公勒石。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/event/writing/JC-00192-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（碑额；碑阳；碑阴 / 清嘉庆二十二年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/text-feature/JC-00192-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清嘉庆二十二年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1817-01-01",
+        "crm:P82b_end_of_the_end": "1817-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "清嘉庆二十二年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1817-01-01",
+        "crm:P82b_end_of_the_end": "1817-12-31"
+      },
+      "crm:P7_took_place_at": {
+        "@id": "jc:place/PLC-00139"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00139",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "泽州县金村镇寺南庄村青莲寺",
+      "crm:P2_has_type": "原址",
+      "crm:P3_has_note": "晋城市泽州县金村镇 | 精度：原址双坐标",
+      "crm:P168_place_is_defined_by": "POINT(112.9893893 35.4581037)"
+    },
+    {
+      "@id": "jc:place/PLC-00001",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "晋城市博物馆",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市城区钟家庄街道 | 精度：建筑范围参考",
+      "crm:P168_place_is_defined_by": "POINT(112.862802 35.491513)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/audit/182",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "跨书重合合并",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/text-feature/JC-00192-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-06"
+      },
+      "crm:P3_has_note": "结论：并入重复条目 JC-06949（来源键：上:entry-00962）；依据：合并依据：太和寨鸣凤班修路碑：题名、嘉庆二十二年、晋城博物馆及通高244厘米一致；宽86/84厘米异录；原书地点异写：晋城博物馆（置信度：已核实）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00192/audit/2750",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "P0原址行政区划纠偏",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00192/text-feature/JC-00192-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-29"
+      },
+      "crm:P3_has_note": "结论：修正PLC-00139为 泽州县/金村镇/寺南庄村（寺=青莲寺，点=-）。；依据：PLC-00139（原址）行政区划字段误抄自现存馆藏地，与自身site_name/reference_place及坐标不符。（置信度：high）"
+    }
+  ]
+}

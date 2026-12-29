@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="zh">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>大周故崔君之墓志铭并序</title>
+        <respStmt>
+          <resp>Digital Epigraphy Standardization</resp>
+          <name>晋城碑刻数据库项目组</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>晋城碑刻数据库</authority>
+        <idno type="filename">JC-00003</idno>
+        <idno type="URI">https://jincheng-epigraphy.org/monument/JC-00003</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>晋城市城区钟家庄街道晋城博物馆</repository>
+            <idno type="localID">JC-00003</idno>
+          </msIdentifier>
+          <msContents>
+            <msItem class="http://www.eagle-network.eu/voc/typeins/lod/92">
+              <note type="inscriptionType">墓葬哀祭</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <objectType ref="http://vocab.getty.edu/aat/300266769">墓志葬具</objectType>
+                  <material ref="http://vocab.getty.edu/aat/300011286">石灰岩</material>
+                  <dimensions type="body" unit="cm">
+                    <height type="高">44.0</height>
+                    <width>42.0</width>
+                    <depth>12.0</depth>
+                  </dimensions>
+                </support>
+                <condition ana="http://www.eagle-network.eu/voc/statepreserv/lod/10">
+                  <p>完好（原录：保存完好；存佚：存在）</p>
+                </condition>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate notBefore="0703" notAfter="0703" evidence="精确年">武则天大周长安三年</origDate>
+            </origin>
+            <provenance type="observed">
+              <p>晋城市博物馆 (WGS84: 35.491513, 112.862802; 精度: 建筑范围参考)</p>
+            </provenance>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface n="1" type="书影/拓片">
+      <graphic url="images/chengqu_p0037_f01.webp"/>
+    </surface>
+    <surface n="2" type="书影/拓片">
+      <graphic url="images/reviewed_v4_page_0222_1.webp"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="edition">
+        <ab n="主体/未分面">
+          大周故崔君之墓志铭并序君讳志，博陵也。祖泰，梁任上党郡守，子孙故为泽州晋城县焉。原夫本系农皇，枝分尚父，公
+          <gap reason="lost" quantity="1" unit="character"/>
+          代袭，衮冕相仍，史册具之，可略言矣。父讳悌，
+          <gap reason="lost" quantity="1" unit="character"/>
+          任骠骑将军。公禀气中和，资灵秘妙，知色空
+          <gap reason="lost" quantity="1" unit="character"/>
+          无实，悟生灭之难依，专务清虚，顿排名利。而
+          <gap reason="lost" quantity="2" unit="character"/>
+          有纪，景命斯终，大唐乾封二年，卒于私第，春秋六十有四。夫司徒氏，坤灵诞庆，匡德呈祥，抱贞顺之芳规，播柔明之雅则，有制版
+          <gap reason="lost" quantity="1" unit="character"/>
+          长
+          <gap reason="lost" quantity="1" unit="character"/>
+          郡君。岂谓与仁无验，积善徒言，大周圣历三年，卒于私寝，春秋九十。粤以长安三年岁次癸卯，一
+          <gap reason="lost" quantity="1" unit="character"/>
+          癸巳朔，
+          <gap reason="lost" quantity="1" unit="character"/>
+          二日甲寅，合塟于泽州城东南二里之高原，礼也。左临罗水，右带通衢，南枕平川，北依修陇。哀于
+          <gap reason="lost" quantity="1" unit="character"/>
+          圮，以顾复恩重，攀慕情深，恐陵谷之将迁，托金石而铭德。其词曰：
+          <gap reason="lost" quantity="1" unit="character"/>
+          邈哉崔氏，系自炎神。公
+          <gap reason="lost" quantity="1" unit="character"/>
+          造起，黼藻相纷。祖维牧伯，父实将军。或忠或孝，
+          <gap reason="lost" quantity="1" unit="character"/>
+          武兼文。惟公挺出，独悟玄真。重兹缶法，轻其假
+          <gap reason="lost" quantity="1" unit="character"/>
+          。昭昭慈母，眷眷怀仁。贞明是蹈，婉顺斯珎。与善无验，瘗玉穷尘。铭今德于不朽，庶寝远而弥新。
+        </ab>
+      </div>
+      <div type="bibliography">
+        <p n="主体/未分面">三晋石刻大全：晋城市城区卷 书7；泽州碑刻大全：第4册 书178；晋城文物通览碑刻卷上：书页2</p>
+      </div>
+      <div type="commentary">
+        <p source="三晋石刻大全">勒石于武则天大周长安三年(703)二月，现存于晋城博物馆。石灰岩方形墓志，高44、宽42、厚12厘米。志记崔志出生名门，禀气中和，专务清虚，乾封二年(667)过世；夫人司徒氏年过九旬，圣历三年(700)过世，三年后合葬。全文楷体竖书，约320字，计18行，行19字，字间用阴线分格。保存完好。</p>
+        <p source="泽州碑刻大全">碑存市博物馆。勒石于大周长安三年(703)。为崔志墓志。保存完好。</p>
+        <p source="晋城文物通览">勒石于武则天大周长安三年(703)岁次癸卯二月癸巳，现存于晋城博物馆。石灰岩方形墓志，高44厘米，宽42厘米，厚12厘米。志记崔志出生名门，禀气中和，专务清虚，乾封二年过世，夫人司徒氏年过九旬，圣历三年过世，三年后合葬。计18行，行19字，字间用阴线分格，全文324字，楷体竖书。保存完好。</p>
+      </div>
+    </body>
+  </text>
+</TEI>

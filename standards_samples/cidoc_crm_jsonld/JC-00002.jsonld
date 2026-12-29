@@ -1,0 +1,141 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "唐代经幢（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00002"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300004829",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "经幢石塔",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/40"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/text-feature/JC-00002-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 70.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 28.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 30.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00003"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002/text-feature/JC-00002-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "唐代经幢（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/linguistic/JC-00002-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/event/writing/JC-00002-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002/linguistic/JC-00002-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "唐代经幢",
+      "crm:P1_is_identified_by": "JC-00002",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/88",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "寺庙宗教"
+      },
+      "crm:P190_has_symbolic_content": "佛顶尊□□□尼经幢\n\n佛顶尊□□罗……\n\n（本碑漶漫严重，仅能依稀辨认数字，故从略）"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002/event/writing/JC-00002-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 唐仪凤元年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/text-feature/JC-00002-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "唐仪凤元年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0676-01-01",
+        "crm:P82b_end_of_the_end": "0676-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "唐仪凤元年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "0676-01-01",
+        "crm:P82b_end_of_the_end": "0676-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00003",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "马道巷",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市城区北街街道 | 精度：建筑范围参考",
+      "crm:P168_place_is_defined_by": "POINT(112.837508 35.506793)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00002/audit/745",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "跨书重合合并",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00002/text-feature/JC-00002-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-06"
+      },
+      "crm:P3_has_note": "结论：并入重复条目 JC-07748（来源键：近现代史迹及其他卷:entry-00001）；依据：合并依据：【近现代史迹及其他卷】同在城区东大街社区、同为唐代八面《佛顶尊胜陀罗尼经幢》（高70×宽28×厚30 vs 长0.78×径0.27米），东大街别无第二座唐幢，确系同件；原行归档；原书地点异写：城区北街街道办事处东大街社区观音阁南约20米处（置信度：已核实）"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[Unit]
+Description=Jincheng Inscriptions Public API & Isolated Review Backend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=jincheng
+Group=jincheng
+WorkingDirectory=/srv/jincheng/app/sites
+EnvironmentFile=/srv/jincheng/private/prod.env
+ExecStart=/usr/bin/python3 /srv/jincheng/app/sites/prod_server.py
+Restart=on-failure
+RestartSec=3s
+
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/jincheng/private
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

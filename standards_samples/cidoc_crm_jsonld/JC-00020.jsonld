@@ -1,0 +1,146 @@
+{
+  "@context": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "crmtex": "http://www.cidoc-crm.org/extensions/crmtex/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "aat": "http://vocab.getty.edu/aat/",
+    "eagle": "http://www.eagle-network.eu/voc/",
+    "jc": "https://jincheng-epigraphy.org/"
+  },
+  "@graph": [
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020",
+      "@type": "crm:E22_Human-Made_Object",
+      "rdfs:label": "敕封牒文碑（石质载体）",
+      "crm:P1_is_identified_by": {
+        "@type": "crm:E42_Identifier",
+        "crm:P190_has_symbolic_content": "JC-00020"
+      },
+      "crm:P2_has_type": {
+        "@id": "http://vocab.getty.edu/aat/300007023",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "地面立碑",
+        "skos:exactOrBroadMatch": "http://www.eagle-network.eu/voc/objtyp/lod/250"
+      },
+      "crm:P56_bears_feature": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/text-feature/JC-00020-I1"
+      },
+      "crm:P108i_was_produced_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/event/production"
+      },
+      "crm:P45_consists_of": {
+        "@id": "http://vocab.getty.edu/aat/300011286",
+        "@type": "crm:E57_Material",
+        "rdfs:label": "石灰岩"
+      },
+      "crm:P43_has_dimension": [
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "高",
+          "crm:P90_has_value": 53.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "宽",
+          "crm:P90_has_value": 210.0,
+          "crm:P91_has_unit": "cm"
+        },
+        {
+          "@type": "crm:E54_Dimension",
+          "rdfs:label": "厚",
+          "crm:P90_has_value": 20.0,
+          "crm:P91_has_unit": "cm"
+        }
+      ],
+      "crm:P44_has_condition": {
+        "@type": "crm:E3_Condition_State",
+        "rdfs:label": "完好",
+        "crm:P3_has_note": "保存完好"
+      },
+      "crm:P55_has_current_location": {
+        "@id": "jc:place/PLC-00013"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020/text-feature/JC-00020-I1",
+      "@type": "crmtex:TX1_Written_Text",
+      "rdfs:label": "敕封牒文碑（刻面：主体/未分面）",
+      "crm:P2_has_type": "主体/未分面",
+      "crm:P56i_is_found_on": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020"
+      },
+      "crm:P128_carries": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/linguistic/JC-00020-I1"
+      },
+      "crmtex:TXP1i_was_written_by": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/event/writing/JC-00020-I1"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020/linguistic/JC-00020-I1",
+      "@type": "crm:E33_Linguistic_Object",
+      "rdfs:label": "敕封牒文碑",
+      "crm:P1_is_identified_by": "JC-00020",
+      "crm:P2_has_type": {
+        "@id": "http://www.eagle-network.eu/voc/typeins/lod/72",
+        "@type": "crm:E55_Type",
+        "rdfs:label": "诏敕制诰"
+      },
+      "crm:P190_has_symbolic_content": "□奉勅：朕惟率世厉俗之制，为政所先；伏节死义之臣，为时罕见。昔□其士，今而进封，庶几恩荣，鼓舞幽显。惟尔生于五季，仕专一心，崛□扰攘之间，奋以精忠之节，视彦章而克□，配仁瞻而用光。有司遗文，久籍典祀，锡之侯爵，贲以嘉名。岂惟慰一郡之□，实以垂千古之□。尚其不昧，彰此□沐。宜特封忠烈侯。牒至，准勅。故牒。\n\n宣和四年三月日，太中大夫、守右臣李；太中大夫、守左臣王；少傅、太宰。\n\n宣和间进士□天□得□□□□□□其□天□专其子□义□□□□□人□□大□□也。□二十八年□□□，道士郭景昭应众人之请也。□□□□其已久湮，□后人不□□□□□□□□新□□□，或□□□□□□之□□也。\n\n应之曰：“使裴君□□□□□□□为之，□□□□□辉光，奈何□焉。□□□□条理典故，□引用宋事□□□。忠义，本朝之急务也。士大夫以伪命换官者，不可胜计，□知它日不因此□侯之增封者耶？”\n\n明昌五年秋七月十有二日，朝列大夫、泽州刺史许安仁书。\n\n冲素大德、前管内威仪道士郭景昭立石。\n\n宋德元刻。"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020/event/writing/JC-00020-I1",
+      "@type": "crmtex:TX2_Writing",
+      "rdfs:label": "镌刻事件（主体/未分面 / 金明昌五年）",
+      "crmtex:TXP1_used_writing_system": "汉字（Chinese Script）",
+      "crmtex:TXP2_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/text-feature/JC-00020-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "金明昌五年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1194-01-01",
+        "crm:P82b_end_of_the_end": "1194-12-31"
+      }
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020/event/production",
+      "@type": "crm:E12_Production",
+      "crm:P108_has_produced": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "金明昌五年",
+        "crm:P3_has_note": "精确年",
+        "crm:P82a_begin_of_the_begin": "1194-01-01",
+        "crm:P82b_end_of_the_end": "1194-12-31"
+      }
+    },
+    {
+      "@id": "jc:place/PLC-00013",
+      "@type": "crm:E53_Place",
+      "rdfs:label": "晋城市第一中学校",
+      "crm:P2_has_type": "存放地",
+      "crm:P3_has_note": "晋城市城区北街街道 | 精度：校址参考",
+      "crm:P168_place_is_defined_by": "POINT(112.844124 35.509192)"
+    },
+    {
+      "@id": "https://jincheng-epigraphy.org/monument/JC-00020/audit/2661",
+      "@type": "crmtex:TX5_Reading",
+      "rdfs:label": "著录文献格式统一",
+      "crmtex:TXP4_examined": {
+        "@id": "https://jincheng-epigraphy.org/monument/JC-00020/text-feature/JC-00020-I1"
+      },
+      "crm:P4_has_time-span": {
+        "@type": "crm:E52_Time-Span",
+        "rdfs:label": "2026-12-28"
+      },
+      "crm:P3_has_note": "结论：批量修改著录文献中涉及《山西文华·史料编》影印本的《山右石刻丛编》《山右金石记》格式，统一补全“太原：三晋出版社，2018年，”并将括号改用分号衔接。；依据：updated_rows=208, updated_items=265（置信度：high）"
+    }
+  ]
+}
