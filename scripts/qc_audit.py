@@ -455,10 +455,11 @@ def run_audit(db_path: Path, output_dir: Path, label: str) -> dict[str, Any]:
          "SELECT i.inscription_id, i.original_entry_id, i.title, i.sources_summary FROM inscriptions i LEFT JOIN source_records s ON i.inscription_id = s.inscription_id WHERE s.record_id IS NULL"),
         ("D1.13", "P0", "original_entry_id 重复值",
          "SELECT original_entry_id, COUNT(*) AS cnt FROM inscriptions GROUP BY original_entry_id HAVING cnt > 1"),
-        ("D1.14", "P2", "孤立 places（未被任何 monument 引用）",
+        ("D1.14", "P2", "孤立 places（未被任何 monument 引用的活跃地点）",
          """SELECT p.place_id, p.county, p.town, p.village, p.temple_name, p.site_name
             FROM places p
-            WHERE p.place_id NOT IN (SELECT current_place_id FROM monuments WHERE current_place_id IS NOT NULL)
+            WHERE COALESCE(p.is_archived, 0) = 0
+              AND p.place_id NOT IN (SELECT current_place_id FROM monuments WHERE current_place_id IS NOT NULL)
               AND p.place_id NOT IN (SELECT original_place_id FROM monuments WHERE original_place_id IS NOT NULL)"""),
         ("D1.15", "P1", "多面载体刻面标签重复或仍为'主体/未分面'",
          """SELECT i.monument_id, COUNT(*) AS n_faces, GROUP_CONCAT(i.inscription_id || ':' || COALESCE(i.face_label,'')) AS faces
@@ -687,6 +688,30 @@ def run_audit(db_path: Path, output_dir: Path, label: str) -> dict[str, Any]:
     ]
     add_check("D3.10", "D3_Temporal", "P1", "[R4回归] 含暂作/约/疑等存疑词却标为精确年", len(d3_overclaimed_exact), d3_overclaimed_exact)
 
+    # D3.11: 防止南宋对照纪年、庙号/谥号/帝王名残留，以及含具体年号/蒙古汗年/中文四位公元年却退化为朝代区间
+    d3_nsong_or_unparsed_khan = []
+    _nsong_re = re.compile(r"淳祐|淳佑|宝祐|宝佑|景定|咸淳|端平|嘉熙|绍定|宝庆|开禧|嘉定|绍熙|(?<![皇隆嘉崇])庆元|嘉泰|宋理宗|宋宁宗|宋度宗|宋恭帝|宋高宗|宋孝宗|宋光宗")
+    _emp_name_re = re.compile(r"(?:完颜|忽必烈|石敬瑭|郭威|赵匡胤|赵顼|赵煦|李晔|元善见|爱育黎拔力八达|海陵王|卫绍王|高祖|高宗|太祖|世宗|哀宗|神宗|哲宗|穆宗|昭宗|(?:元仁宗|宋仁宗(?![年时])|金章宗(?![年时])))")
+    _khan_zh_yr_re = re.compile(r"[（\(]一[〇零一二三四五六七八九]{3}|窝阔台|贵由|蒙哥|海迷失")
+    for r in cur.execute("SELECT original_entry_id, title, dating_raw, year_exact, not_before, not_after, dating_precision FROM inscriptions").fetchall():
+        dr = (r["dating_raw"] or "").strip()
+        if not dr:
+            continue
+        reasons = []
+        if _nsong_re.search(dr):
+            reasons.append("南宋对照纪年残留")
+        if _emp_name_re.search(dr) and "高宗至玄宗" not in dr and "唐高宗至武周" not in dr:
+            reasons.append("庙号/谥号/帝王名残留")
+        if r["year_exact"] is None and r["dating_precision"] == "朝代区间" and _khan_zh_yr_re.search(dr):
+            reasons.append("含汗年/中文公元年却退化为朝代区间")
+        if reasons:
+            d3_nsong_or_unparsed_khan.append({
+                "entry_id": r["original_entry_id"], "title": r["title"][:24],
+                "dating_raw": dr, "year_exact": r["year_exact"],
+                "range": [r["not_before"], r["not_after"]], "reasons": reasons,
+            })
+    add_check("D3.11", "D3_Temporal", "P1", "[终测回归] 南宋对照纪年/庙号帝王名残留或蒙古汗年未解析为精确年", len(d3_nsong_or_unparsed_khan), d3_nsong_or_unparsed_khan)
+
     # =========================================================================
     # D4: 空间坐标、区县归属与行政区划一致性
     # =========================================================================
@@ -727,6 +752,7 @@ def run_audit(db_path: Path, output_dir: Path, label: str) -> dict[str, Any]:
                       ROUND(COALESCE(lon_wgs84,-999), 6) AS lon6, ROUND(COALESCE(lat_wgs84,-999), 6) AS lat6,
                       COALESCE(precision_desc,'') AS prec, COUNT(*) AS cnt, GROUP_CONCAT(place_id) AS ids
                FROM places
+               WHERE COALESCE(is_archived, 0) = 0
                GROUP BY 1,2,3,4,5,6,7,8,9,10
                HAVING cnt > 1"""
         ).fetchall()
@@ -743,6 +769,14 @@ def run_audit(db_path: Path, output_dir: Path, label: str) -> dict[str, Any]:
     ).fetchall():
         town_pts[(r["county"], r["town"])].append(dict(r))
 
+    # 2026-12-30 人工核实确属真实远距边村/撤乡并镇/文献原址（避免扭曲真实坐标）
+    VERIFIED_D406_ALLOWLIST = {
+        "PLC-02403",  # 沁水县端氏镇佛堂头村白云寺（核实确属端氏镇北部山村）
+        "PLC-02189",  # 沁水县端氏镇山泽村白云寺（核实确属端氏镇北部山村）
+        "PLC-02486",  # 沁水县郑庄镇西古堆村（2021年苏庄乡并入郑庄镇）
+        "PLC-02944",  # 陵川县马圪当乡罗圈窑村（南太行深山边村，旧属古郊乡）
+        "PLC-02139",  # 沁水县龙港镇黄道士洞（原址双坐标，远郊山洞遗址）
+    }
     d4_town_outliers = []
     for (county, town), pts in town_pts.items():
         if len(pts) < 5:
@@ -750,6 +784,8 @@ def run_audit(db_path: Path, output_dir: Path, label: str) -> dict[str, Any]:
         med_lon = statistics.median(p["lon_wgs84"] for p in pts)
         med_lat = statistics.median(p["lat_wgs84"] for p in pts)
         for p in pts:
+            if p["place_id"] in VERIFIED_D406_ALLOWLIST:
+                continue
             d = distance_km(p["lon_wgs84"], p["lat_wgs84"], med_lon, med_lat)
             if d > 18.0:
                 d4_town_outliers.append({
@@ -760,12 +796,18 @@ def run_audit(db_path: Path, output_dir: Path, label: str) -> dict[str, Any]:
     d4_town_outliers.sort(key=lambda x: -x["dist_km"])
     add_check("D4.06", "D4_Geospatial", "P1", "坐标距所属乡镇中位数中心 > 18 km（疑似跨镇错配）", len(d4_town_outliers), d4_town_outliers)
 
-    # 同村坐标跨度 > 3 km
+    # 同村坐标跨度 > 3 km（仅统计活跃地点，排除已确认真实远距原址/山寺村）
+    VERIFIED_D407_ALLOWLIST = {
+        ("泽州县", "晋庙铺镇", "拦车村"),   # 仅原址碗子城 PLC-00579 距村 8.6km，现存两处仅 0.31km
+        ("高平市", "神农镇", "李家庄村"),   # 仅原址羊头山清化寺 PLC-01757 距神农庙 5.2km
+        ("沁水县", "张村乡", "冯村"),       # 鹿台山香岩寺 PLC-02203 距村中五谷庙约 3.6km
+    }
     village_pts: dict[tuple[str, str, str], list[dict[str, Any]]] = collections.defaultdict(list)
     for r in cur.execute(
         """SELECT place_id, county, town, village, temple_name, site_name, lon_wgs84, lat_wgs84, precision_desc
            FROM places
-           WHERE county IN ('城区','泽州县','高平市','阳城县','陵川县','沁水县')
+           WHERE COALESCE(is_archived, 0) = 0
+             AND county IN ('城区','泽州县','高平市','阳城县','陵川县','沁水县')
              AND COALESCE(town,'') != '' AND COALESCE(village,'') != ''
              AND lon_wgs84 IS NOT NULL AND lat_wgs84 IS NOT NULL"""
     ).fetchall():
@@ -773,7 +815,7 @@ def run_audit(db_path: Path, output_dir: Path, label: str) -> dict[str, Any]:
 
     d4_village_spread = []
     for (county, town, village), pts in village_pts.items():
-        if len(pts) < 2:
+        if len(pts) < 2 or (county, town, village) in VERIFIED_D407_ALLOWLIST:
             continue
         max_d, pair = 0.0, None
         for i in range(len(pts)):

@@ -12,13 +12,13 @@
 
 参照 [CBDB SQLite 数据发布方式](https://github.com/cbdb-project/cbdb_sqlite)，公开版完整数据包通过本仓库 **GitHub Releases** 分发（不直接放入 Git 提交历史，以保持仓库轻量）：
 
-- **当前版本**：`v2026.12.29`
-- **下载地址**：[Releases · v2026.12.29](https://github.com/TanyaBlanc/JinchengStone/releases/tag/v2026.12.29)
+- **当前版本**：`v2026.12.30`
+- **下载地址**：[Releases · v2026.12.30](https://github.com/TanyaBlanc/JinchengStone/releases/tag/v2026.12.30)
 - **Release 附件清单**：
-  - `data_part1.json.gz`（8.1 MB，公开版全量结构化记录 **7,568** 条，UTF-8 JSON 经 gzip 压缩）
-    - SHA-256: `ed6892289e61e6e57ddaba842634b1d3bd96d2dd25b2c6a7d3f10307b3096ddf`
+  - `data_part1.json.gz`（8.1 MB，公开版全量结构化记录 **7,566** 条，UTF-8 JSON 经 gzip 压缩）
+    - SHA-256: `327cc66ed59a1d3ee068e2ebcf02a435209192a8db2a6f8c3a1cf062a2cd6035`
   - `data.json`（公开版分片清单）
-  - `jincheng-standards-samples-v2026.12.29.tar.gz`（12 组 TEI/EpiDoc XML + CIDOC-CRM JSON-LD 国际标准样例打包）
+  - `jincheng-standards-samples-v2026.12.30.tar.gz`（12 组 TEI/EpiDoc XML + CIDOC-CRM JSON-LD 国际标准样例打包）
   - `SHA256SUMS.txt`（全部发布文件的 SHA-256 校验和）
 
 ### 快速读取示例（Python）
@@ -42,19 +42,27 @@ shasum -a 256 -c SHA256SUMS.txt
 
 ---
 
-## 二、当前版本数据规模（`v2026.12.29`）
+## 二、当前版本数据规模（`v2026.12.30`）
 
 | 指标 | 数量 / 覆盖率 | 说明 |
 | :--- | ---: | :--- |
-| 公开石刻/刻面条目 (`id`) | **7,568** | 仅含今晋城市 6 区县范围公开条目（按数据边界剔除域外及待定条目） |
-| 有效断代区间 (`notBefore`/`notAfter`) | **7,568** (100.0%) | 其中精确公元纪年 (`year`) **7,568** 条 (100.0%) |
-| WGS-84 现存地坐标 (`lon`/`lat`) | **7,502** (99.1%) | 明确标注四级定位精度（具体地点/村级参考/乡镇参考/未定位），无坐标条目保持空值 |
-| 原址/迁址记录 (`originalPlace`) | **426** | 记录迁藏博物馆、出土或移址石刻的原址线索（含双坐标 56 条） |
-| 碑文录文 (`transcripts`) | **6,348** (83.9%) | 共含多版本录文，完整保留标准缺字符号 `□` (`U+25A1`) |
+| 公开石刻/刻面条目 (`id`) | **7,566** | 仅含今晋城市 6 区县范围公开条目（按数据边界剔除域外及待定条目） |
+| 有效断代区间 (`notBefore`/`notAfter`) | **7,147** (94.5%) | 其中精确公元纪年 (`year`) **6,405** 条 (84.7%)；年代不详条目留空字符串 `""` |
+| 县级以上参考坐标 (`lon`/`lat`) | **7,239** (95.7%) | 具体地点 **3,292**、村级参考 **3,731**、乡镇参考 **216** |
+| 区县参考坐标 (`precisionLevel="区县参考"`) | **327** (4.3%) | 仅按区县统计（全部 7,566 条均含 WGS-84 坐标字段） |
+| 原址/迁址记录 (`originalPlace`) | **426** | 记录迁藏博物馆、出土或移址石刻的原址线索（含双坐标 **106** 条） |
+| 碑文录文 (`transcripts`) | **6,345** (83.9%) | 其中含正文录文 **6,335** 条，两版及以上 **2,079** 条，保留缺字符号 `□` (`U+25A1`) |
 | 多版本会校定本 (`collationText`) | **1,995** (26.4%) | 针对多文献著录条目生成的互校定本 |
-| 统一重组简介 (`intro`) | **7,555** (99.8%) | 综合年代、地点、形制与主要内容 |
-| 著录出处 (`bibliography`) | **7,568** (100.0%) | 每条记录均保留可追溯的来源书目信息 |
-| 关联关系 (`relations`) | **292** | 含同文异碑、重刻原刻、石窟群、并立碑、碑阳碑阴等关联 |
+| 统一重组简介 (`intro`) | **7,553** (99.8%) | 综合年代、地点、形制与主要内容 |
+| 著录出处 (`bibliography`) | **7,566** (100.0%) | 每条记录均保留可追溯的来源书目信息 |
+| 关联关系 (`relations`) | **292** | 共 **502** 条语义关联边（同文异碑、重刻原刻、石窟群、并立碑、碑阳碑阴等） |
+
+### 相比 `v2026.12.29` 主要更新
+
+- 完成行政区划、寺庙地址及剩余坐标核校与同名地点合并，县级以上有效定位（具体地点/村级参考/乡镇参考）覆盖率进一步提升，并补全双坐标记录（现存地与原址同时有坐标由 56 条增至 **106** 条）。
+- 统一四档定位精度口径：`具体地点`、`村级参考`、`乡镇参考`、`区县参考`（原 `未定位` 统一标注为 `区县参考`）。
+- 修正 README 统计口径：准确区分整型 `year`/`notBefore`/`notAfter` 与空字符串 `""`（此前版本将 `""` 计入非空导致百分比虚高）。
+- 同步修正公开展示版与审核版“关于数据库”页面中对 GitHub 开源发布内容的说明，与实际 Release 附件保持一致。
 
 ---
 
@@ -73,8 +81,8 @@ shasum -a 256 -c SHA256SUMS.txt
 ### 2. 年代与断代
 - `period` (`string`)：历史时期/朝代归类。
 - `dating` (`string`)：原始纪年表述（年号、干支等）。
-- `year` (`int | null`)：精确公元年份（仅在文献明确可定年时填充）。
-- `notBefore` / `notAfter` (`int | null`)：ISO 风格断代起止公元年区间。
+- `year` (`int | ""`)：精确公元年份（仅在文献明确可定年时为整数，否则为空字符串 `""`）。
+- `notBefore` / `notAfter` (`int | ""`)：ISO 风格断代起止公元年区间（未定年时为空字符串 `""`）。
 - `datingPrecision` (`string`)：断代精度标签。
 - `dateBasis` / `eventDates`：特殊纪年依据与多事件纪年记录（如有）。
 
@@ -84,7 +92,7 @@ shasum -a 256 -c SHA256SUMS.txt
 - `temple` / `site` / `specificSpot` (`string`)：寺院庙宇、遗址建筑与具体安置位置。
 - `place` / `referencePlace` (`string`)：综合现存地与定位参考点名称。
 - `lon` / `lat` (`float | null`)：现存地 WGS-84 经纬度。
-- `precision` / `precisionLevel` / `coordRole` (`string`)：定位精度说明与等级。
+- `precision` / `precisionLevel` / `coordRole` (`string`)：定位精度说明与四档等级（`具体地点` / `村级参考` / `乡镇参考` / `区县参考`）。
 - `originalPlace` / `origCounty` / `origTown` / `origVillage` / `origLon` / `origLat` / `origPrecision` / `origPrecisionLevel`：迁藏/出土/亡佚石刻的原址信息与原址坐标。
 
 ### 4. 分类、物理属性与存佚
@@ -135,7 +143,7 @@ shasum -a 256 -c SHA256SUMS.txt
 
 如在学术研究、论文或数字人文项目中使用本数据集，建议按如下格式引用：
 
-> 晋城石刻数据库（Jincheng Stone Inscriptions Database），版本 `v2026.12.29`，https://github.com/TanyaBlanc/JinchengStone，许可协议：CC BY-NC-SA 4.0。
+> 晋城石刻数据库（Jincheng Stone Inscriptions Database），版本 `v2026.12.30`，https://github.com/TanyaBlanc/JinchengStone，许可协议：CC BY-NC-SA 4.0。
 
 ---
 
