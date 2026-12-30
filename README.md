@@ -10,8 +10,6 @@
 
 ## 一、版本与数据下载（GitHub Releases）
 
-参照 [CBDB SQLite 数据发布方式](https://github.com/cbdb-project/cbdb_sqlite)，公开版完整数据包通过本仓库 **GitHub Releases** 分发（不直接放入 Git 提交历史，以保持仓库轻量）：
-
 - **当前版本**：`v2026.12.30`
 - **下载地址**：[Releases · v2026.12.30](https://github.com/TanyaBlanc/JinchengStone/releases/tag/v2026.12.30)
 - **Release 附件清单**：
@@ -135,24 +133,11 @@ shasum -a 256 -c SHA256SUMS.txt
 ## 五、数据边界说明
 
 - 本仓库仅公开发布**公开版只读数据投影**、国际标准映射样例与数据质量核验脚本。
-- 不包含内部审核库、未公开原始扫描/田野摄影原片、服务端运维与部署配置或任何本机路径/密钥信息。
 
 ---
 
-## 六、引用格式（Citation）
+## 六、许可协议（License）
 
-如在学术研究、论文或数字人文项目中使用本数据集，建议按如下格式引用：
-
-> 晋城石刻数据库（Jincheng Stone Inscriptions Database），版本 `v2026.12.30`，https://github.com/TanyaBlanc/JinchengStone，许可协议：CC BY-NC-SA 4.0。
-
----
-
-## 七、许可协议（License）
-
-本数据集、说明文档及国际标准映射样例采用 **[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)** 发布。
-
-- **署名（BY）**：您必须给出适当的署名，提供指向本许可协议的链接，同时标明是否对原始数据作了修改。
-- **非商业性使用（NC）**：您不得将本数据集用于商业目的。
-- **相同方式共享（SA）**：如果您再混合、转换或者基于本数据集进行创作，您必须基于与原先许可协议相同的许可协议分发您的贡献。
+本数据集、说明文档及国际标准映射样例采用 **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)** 发布。
 
 详情请参阅仓库根目录的 [LICENSE](LICENSE) 文件。
